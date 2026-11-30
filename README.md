@@ -17,9 +17,9 @@
 
 <br><br>
 
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.1.1/UnsubTV-Companion-0.2.43.apk"><img alt="Скачать для телефона Android" src=".github/readme/btn-android-ru.svg" height="56"></a>&nbsp;
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.1.1/UnsubTV-Setup-1.1.50.zip"><img alt="Скачать для ПК с Windows" src=".github/readme/btn-windows-ru.svg" height="56"></a>&nbsp;
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.1.1/UnsubTV-3.1.1-155.apk"><img alt="Скачать TV APK" src=".github/readme/btn-tv-ru.svg" height="56"></a>
+<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.2.179/UnsubTV-Companion-0.2.63.apk"><img alt="Скачать для телефона Android" src=".github/readme/btn-android-ru.svg" height="56"></a>&nbsp;
+<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.2.179/UnsubTV-Setup-1.1.65.zip"><img alt="Скачать для ПК с Windows" src=".github/readme/btn-windows-ru.svg" height="56"></a>&nbsp;
+<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.2.179/UnsubTV-3.2.179-179.apk"><img alt="Скачать TV APK" src=".github/readme/btn-tv-ru.svg" height="56"></a>
 
 <sub>Телефон или ПК и телевизор должны быть в одной домашней сети</sub>
 
