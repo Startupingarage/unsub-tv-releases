@@ -17,9 +17,9 @@
 
 <br><br>
 
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.2.179/UnsubTV-Companion-0.2.63.apk"><img alt="Download for Android phone" src=".github/readme/btn-android-en.svg" height="56"></a>&nbsp;
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.2.179/UnsubTV-Setup-1.1.65.zip"><img alt="Download for Windows PC" src=".github/readme/btn-windows-en.svg" height="56"></a>&nbsp;
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.2.179/UnsubTV-3.2.179-179.apk"><img alt="Download the TV APK" src=".github/readme/btn-tv-en.svg" height="56"></a>
+<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.3.0/UnsubTV-Companion-0.2.64.apk"><img alt="Download for Android phone" src=".github/readme/btn-android-en.svg" height="56"></a>&nbsp;
+<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.3.0/UnsubTV-Setup-1.1.66.zip"><img alt="Download for Windows PC" src=".github/readme/btn-windows-en.svg" height="56"></a>&nbsp;
+<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.3.0/UnsubTV-3.3.0-180.apk"><img alt="Download the TV APK" src=".github/readme/btn-tv-en.svg" height="56"></a>
 
 <sub>The phone or PC and the TV must be on the same home network</sub>
 
