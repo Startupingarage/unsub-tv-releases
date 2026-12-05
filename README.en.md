@@ -17,19 +17,21 @@
 
 <br><br>
 
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.3.0/UnsubTV-Companion-0.2.64.apk"><img alt="Download for Android phone" src=".github/readme/btn-android-en.svg" height="56"></a>&nbsp;
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.3.0/UnsubTV-Setup-1.1.66.zip"><img alt="Download for Windows PC" src=".github/readme/btn-windows-en.svg" height="56"></a>&nbsp;
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.3.0/UnsubTV-3.3.0-180.apk"><img alt="Download the TV APK" src=".github/readme/btn-tv-en.svg" height="56"></a>
+<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.3.2/UnsubTV-Companion-0.2.66.apk"><img alt="Download for Android phone" src=".github/readme/btn-android-en.svg" height="56"></a>&nbsp;
+<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.3.2/UnsubTV-Setup-1.1.68.zip"><img alt="Download for Windows PC" src=".github/readme/btn-windows-en.svg" height="56"></a>&nbsp;
+<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.3.2/UnsubTV-3.3.2-182.apk"><img alt="Download the TV APK" src=".github/readme/btn-tv-en.svg" height="56"></a>
 
-<sub>The phone or PC and the TV must be on the same home network</sub>
-
-<br>
-
-[**🚀 Quick start (install)**](#quick-start) &nbsp;·&nbsp; [**Why**](#why) &nbsp;·&nbsp; [**Features**](#features) &nbsp;·&nbsp; [**Remote**](#remote) &nbsp;·&nbsp; [**How it works**](#how-it-works) &nbsp;·&nbsp; [**FAQ**](#faq) &nbsp;·&nbsp; [**Privacy**](#privacy)
+<sub>Unsub TV 3.3.2 · Companion 0.2.66 · Setup 1.1.68 · the phone or PC and the TV must be on the same home network</sub>
 
 <br>
 
-<img alt="Unsub TV on a TV: home screen, focused movie, movie actions, My shelf, voice search results, more rows" src=".github/readme/tour-en.svg" width="100%">
+[**🚀 Quick start**](#quick-start) &nbsp;·&nbsp; [**Why**](#why) &nbsp;·&nbsp; [**Features**](#features) &nbsp;·&nbsp; [**Glass**](#glass) &nbsp;·&nbsp; [**Screensaver**](#screensaver) &nbsp;·&nbsp; [**Remote**](#remote) &nbsp;·&nbsp; [**FAQ**](#faq) &nbsp;·&nbsp; [**Privacy**](#privacy)
+
+<br>
+
+<img alt="Unsub TV 3.3.2 home screen: the glass focus flows between cards, then a movie card opens" src=".github/readme/anim/home-ru.webp" width="100%">
+
+<sub>Recorded on an Android TV emulator with demonstration data, Russian interface</sub>
 
 </div>
 
@@ -78,6 +80,8 @@ Connect the phone or PC and the TV to **the same home router**. A guest network 
 
 </details>
 
+<img alt="Companion for Android and Setup for Windows" src=".github/readme/shots/en/companion.jpg" width="100%">
+
 ### Step 3. Connect the TV
 
 The wizard shows where to turn on **Wireless debugging** on the TV. A couple of things people trip over:
@@ -94,7 +98,10 @@ Wait for the wizard's final screen: "preparing the file" doesn't mean it's insta
 <summary><b>🔄 How to update</b></summary>
 <br>
 
-Grab the latest Companion or Setup from [Releases](https://github.com/Startupingarage/unsub-tv-releases/releases/latest) and choose **Update Unsub TV**. The new version installs over the old one; settings and lists stay.
+- **Right on the TV.** From 3.3.0 on: open the bell on the home screen and choose **Check**. The new version installs over the old one.
+- **From a phone or PC.** Grab the latest Companion or Setup from [Releases](https://github.com/Startupingarage/unsub-tv-releases/releases/latest) and choose **Update Unsub TV**.
+
+Settings, lists and app sign-ins stay.
 
 </details>
 
@@ -126,14 +133,14 @@ You pay for five to seven services, then spend the evening jumping between five 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <img src=".github/readme/shots/en/home.jpg" alt="Home screen">
+      <img src=".github/readme/shots/en/home-movie.jpg" alt="Home screen with a movie in focus">
       <h3>🏠 One home screen</h3>
-      Recommendations from YouTube and films next to your favorite apps. Focus glows, so you see it from the couch.
+      YouTube and film recommendations in one row, Continue and Watch later tabs, your apps below. The focused card is lit by glass, so you see it from the couch.
     </td>
     <td width="33%" valign="top">
-      <img src=".github/readme/shots/en/voice-results.jpg" alt="Voice search results">
-      <h3>🎙️ Just say it</h3>
-      Press the mic on the remote and say a title, or describe a mood: <i>“classic sci-fi”</i>, <i>“a comedy for tonight”</i>.
+      <img src=".github/readme/shots/en/movie.jpg" alt="Movie card">
+      <h3>🎬 Movie card</h3>
+      Watch, save for later, find the trailer, mark as watched, find similar or hide. Hold <kbd>OK</kbd> on any card for the actions.
     </td>
     <td width="33%" valign="top">
       <img src=".github/readme/shots/en/lists.jpg" alt="My shelf">
@@ -143,19 +150,19 @@ You pay for five to seven services, then spend the evening jumping between five 
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <img src=".github/readme/shots/en/movie.jpg" alt="Movie card actions">
-      <h3>⚡ One click actions</h3>
-      Watch, save for later, mark as watched, hide, find similar. Hold <kbd>OK</kbd> on any card.
+      <img src=".github/readme/shots/en/voice.jpg" alt="Voice search">
+      <h3>🎙️ Just say it</h3>
+      Press the mic on the remote and say a title, or describe a mood: <i>“animated dragon movie”</i>, <i>“a comedy for tonight”</i>.
     </td>
     <td width="33%" valign="top">
-      <img src=".github/readme/shots/en/companion.jpg" alt="Android Companion">
-      <h3>📱 Phone as a remote</h3>
-      The Companion installs and updates the TV app, types searches for you and opens your lists.
+      <img src=".github/readme/shots/en/voice-results.jpg" alt="Search results">
+      <h3>🔎 Finds what you meant</h3>
+      Results with posters, plus “Did you mean” when the title has a typo.
     </td>
     <td width="33%" valign="top">
-      <img src=".github/readme/shots/en/settings.jpg" alt="Settings">
-      <h3>🛠️ Yours to tune</h3>
-      Home screen, search, screen and sound, remote and sleep timer. English and Russian out of the box.
+      <img src=".github/readme/shots/en/home-rows.jpg" alt="Lower rows of the home screen">
+      <h3>⬇️ One press down</h3>
+      Continue watching, Watch later and more recommendations are one <kbd>▼</kbd> away.
     </td>
   </tr>
 </table>
@@ -168,10 +175,31 @@ You pay for five to seven services, then spend the evening jumping between five 
 - **Type from your phone.** Scan the QR on the TV and send text from the phone instead of typing with arrows.
 - **Updates keep your stuff.** A new version installs over the old one; settings, lists and keys stay.
 - **Easy way back.** One switch in settings returns the stock home screen of your TV.
-- **Light on old boxes.** Static background, limited downloads and no focus zoom when RAM is low.
+- **Light on old boxes.** On weak hardware the glass simplifies itself, and the background and downloads are limited.
 - **Works on its own.** After setup the TV needs neither the phone nor an always-on PC.
+- **English and Russian** in the TV app, Companion and Setup.
 
 </details>
+
+<img src=".github/readme/divider.svg" width="100%" alt="">
+
+## Glass
+
+In 3.3 buttons, chips and panels turned to glass, and the focus highlight flows from element to element as you move with the remote. The focused poster grows a little and casts a soft shadow.
+
+<img alt="Settings: Screen and sound with appearance, glass effects and screensaver preview" src=".github/readme/shots/en/settings.jpg" width="100%">
+
+**Settings → Screen and sound → Glass effects**: Auto, Full, Light or Ultra. In Ultra (Android 13+ with hardware rendering) the background shows through the panels and bends softly at their edges. Light and dark themes live under Appearance.
+
+<img src=".github/readme/divider.svg" width="100%" alt="">
+
+## Screensaver
+
+Glass clock digits over a living Topography relief. When the minute changes, a pulse runs across the relief. Date and local weather sit below.
+
+<img alt="Unsub TV screensaver: glass clock digits over a living relief, a pulse runs across it when the minute changes" src=".github/readme/anim/screensaver.webp" width="100%">
+
+Try it on your TV: **Settings → Screen and sound → Screensaver preview**. Your own photos can be turned on there too.
 
 <img src=".github/readme/divider.svg" width="100%" alt="">
 
@@ -181,8 +209,9 @@ You pay for five to seven services, then spend the evening jumping between five 
 | :-- | :-- |
 | <kbd>🎤</kbd> | Voice search from anywhere |
 | <kbd>OK</kbd> | Open the card |
-| <kbd>OK</kbd> *hold* | More actions: later, watched, hide, similar |
+| <kbd>OK</kbd> *hold* | More actions: later, watched, similar, hide |
 | <kbd>▼</kbd> | Scroll down to continue watching and watch later |
+| <kbd>Menu</kbd> | Refresh recommendations |
 | <kbd>Home</kbd> | Back to Unsub TV |
 
 <img src=".github/readme/divider.svg" width="100%" alt="">
@@ -198,6 +227,7 @@ flowchart LR
     films["🎬 Film catalog"] -- "search · posters" --> tv
     rel[("GitHub Releases")] -. "new versions" .-> phone
     rel -. "new versions" .-> pc
+    rel -. "new versions" .-> tv
 ```
 
 <img src=".github/readme/divider.svg" width="100%" alt="">
@@ -213,13 +243,19 @@ Yes. No subscription, no ads, no paid tier. The project lives on donations only.
 <details>
 <summary><b>Will I lose my stock TV home screen?</b></summary>
 <br>
-No. <b>Settings → Home screen → Home screen → Factory</b> brings it back. To return, open Unsub TV from the app list and switch it back. Apps and accounts stay where they are.
+No. <b>Settings → Home screen → Home display → Factory mode</b> brings it back. To return, open Unsub TV from the app list and switch it back. Apps and accounts stay where they are.
 </details>
 
 <details>
 <summary><b>Does the TV need my phone or PC to stay on?</b></summary>
 <br>
-No. They are needed for setup and updates. After that the TV works on its own.
+No. They are needed for setup. After that the TV works on its own and can update itself from the bell on the home screen.
+</details>
+
+<details>
+<summary><b>Why doesn't my glass look like the recording?</b></summary>
+<br>
+On weak boxes Auto picks the light glass so the interface stays smooth. You can switch the mode in <b>Settings → Screen and sound → Glass effects</b>; Ultra needs Android 13+.
 </details>
 
 <details>
@@ -243,6 +279,9 @@ Android TV and Google TV boxes and TVs with Android 8.0 or later. The main test 
 - [x] Voice search and search by description
 - [x] My shelf: watch later, continue, watched, don’t suggest
 - [x] New home screen with a big hero card
+- [x] Glass interface and the Ultra mode
+- [x] Screensaver with a living relief and a glass clock
+- [x] Updates right from the TV
 
 <img src=".github/readme/divider.svg" width="100%" alt="">
 
@@ -258,7 +297,9 @@ Unsub TV is free and always will be. If it saved you a subscription or two, ⭐ 
 
 Unsub TV is proprietary. All rights reserved. Third-party components keep their own licenses.
 
-Screenshots use demonstration data. Nature and space photographs from Wikimedia Commons: Kevin M. Gill, Jakub Hałun (CC BY 4.0); Michal Klajban, Giles Laurent, Gerda Arendt (CC BY-SA 4.0); Sonse (CC BY 2.0); NASA (public domain). The showcase film posters are in the public domain.
+The screensaver background is based on the Topography component from [React Bits](https://github.com/DavidHDev/react-bits) by David Haz (MIT + Commons Clause, [license](https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md)).
+
+Screenshots and recordings come from an Android TV emulator with demonstration data. Showcase posters and stills come from the Blender open movies: Sintel, Big Buck Bunny, Tears of Steel (CC BY 3.0, Blender Foundation), Cosmos Laundromat (CC BY 4.0, Blender Institute), Sprite Fright (CC BY 4.0, Blender Studio), Elephants Dream (CC BY 2.5, Orange Open Movie Project). The YouTube video titles in the showcase are made up. Photographs from Wikimedia Commons: Kevin M. Gill (CC BY 4.0), Giles Laurent (CC BY-SA 4.0).
 
 <div align="center">
 <br>
