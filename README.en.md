@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.3.2/UnsubTV-Companion-0.2.66.apk"><img alt="Download for Android phone" src=".github/readme/btn-android-en.svg" height="56"></a>&nbsp;
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.3.2/UnsubTV-Setup-1.1.68.zip"><img alt="Download for Windows PC" src=".github/readme/btn-windows-en.svg" height="56"></a>&nbsp;
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.3.2/UnsubTV-3.3.2-182.apk"><img alt="Download the TV APK" src=".github/readme/btn-tv-en.svg" height="56"></a>
+<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.3.6/UnsubTV-Companion-0.2.70.apk"><img alt="Download for Android phone" src=".github/readme/btn-android-en.svg" height="56"></a>&nbsp;
+<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.3.6/UnsubTV-Setup-1.1.72.zip"><img alt="Download for Windows PC" src=".github/readme/btn-windows-en.svg" height="56"></a>&nbsp;
+<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.3.6/UnsubTV-3.3.6-186.apk"><img alt="Download the TV APK" src=".github/readme/btn-tv-en.svg" height="56"></a>
 
-<sub>Unsub TV 3.3.2 · Companion 0.2.66 · Setup 1.1.68 · the phone or PC and the TV must be on the same home network</sub>
+<sub>Unsub TV 3.3.6 · Companion 0.2.70 · Setup 1.1.72 · the phone or PC and the TV must be on the same home network</sub>
 
 <br>
 
@@ -29,7 +29,7 @@
 
 <br>
 
-<img alt="Unsub TV 3.3.2 home screen: the glass focus flows between cards, then a movie card opens" src=".github/readme/anim/home-ru.webp" width="100%">
+<img alt="Unsub TV home screen: the glass focus flows between cards, then a movie card opens" src=".github/readme/anim/home-ru.webp" width="100%">
 
 <sub>Recorded on an Android TV emulator with demonstration data, Russian interface</sub>
 
@@ -200,6 +200,8 @@ Glass clock digits over a living Topography relief. When the minute changes, a p
 <img alt="Unsub TV screensaver: glass clock digits over a living relief, a pulse runs across it when the minute changes" src=".github/readme/anim/screensaver.webp" width="100%">
 
 Try it on your TV: **Settings → Screen and sound → Screensaver preview**. Your own photos can be turned on there too.
+
+**Settings → Screen and sound → Screensaver quality**: Auto, Light, Standard or Ultra. In Auto the screensaver measures its frame times and picks what the box can handle. This setting is separate from the glass effects.
 
 <img src=".github/readme/divider.svg" width="100%" alt="">
 
