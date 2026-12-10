@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.3.2/UnsubTV-Companion-0.2.66.apk"><img alt="Скачать для телефона Android" src=".github/readme/btn-android-ru.svg" height="56"></a>&nbsp;
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.3.2/UnsubTV-Setup-1.1.68.zip"><img alt="Скачать для ПК с Windows" src=".github/readme/btn-windows-ru.svg" height="56"></a>&nbsp;
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.3.2/UnsubTV-3.3.2-182.apk"><img alt="Скачать TV APK" src=".github/readme/btn-tv-ru.svg" height="56"></a>
+<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.3.6/UnsubTV-Companion-0.2.70.apk"><img alt="Скачать для телефона Android" src=".github/readme/btn-android-ru.svg" height="56"></a>&nbsp;
+<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.3.6/UnsubTV-Setup-1.1.72.zip"><img alt="Скачать для ПК с Windows" src=".github/readme/btn-windows-ru.svg" height="56"></a>&nbsp;
+<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.3.6/UnsubTV-3.3.6-186.apk"><img alt="Скачать TV APK" src=".github/readme/btn-tv-ru.svg" height="56"></a>
 
-<sub>Unsub TV 3.3.2 · Companion 0.2.66 · Setup 1.1.68 · телефон или ПК и телевизор должны быть в одной домашней сети</sub>
+<sub>Unsub TV 3.3.6 · Companion 0.2.70 · Setup 1.1.72 · телефон или ПК и телевизор должны быть в одной домашней сети</sub>
 
 <br>
 
@@ -29,7 +29,7 @@
 
 <br>
 
-<img alt="Главный экран Unsub TV 3.3.2: стеклянная подсветка перетекает между карточками, затем открывается карточка фильма" src=".github/readme/anim/home-ru.webp" width="100%">
+<img alt="Главный экран Unsub TV: стеклянная подсветка перетекает между карточками, затем открывается карточка фильма" src=".github/readme/anim/home-ru.webp" width="100%">
 
 <sub>Запись с эмулятора Android TV, демонстрационные данные</sub>
 
@@ -200,6 +200,8 @@
 <img alt="Заставка Unsub TV: стеклянные цифры часов над живым рельефом, при смене минуты по фону расходится импульс" src=".github/readme/anim/screensaver.webp" width="100%">
 
 Посмотреть заставку на своём ТВ: **Настройки → Экран и звук → Предпросмотр заставки**. Там же можно включить свои фотографии.
+
+**Настройки → Экран и звук → Качество заставки**: «Авто», «Лёгкое», «Стандартное» или «Ультра». В режиме «Авто» заставка измеряет время кадров и сама выбирает, что потянет приставка. Эта настройка не зависит от эффектов стекла.
 
 <img src=".github/readme/divider.svg" width="100%" alt="">
 
