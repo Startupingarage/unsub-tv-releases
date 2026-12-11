@@ -17,11 +17,9 @@
 
 <br><br>
 
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.3.6/UnsubTV-Companion-0.2.70.apk"><img alt="Download for Android phone" src=".github/readme/btn-android-en.svg" height="56"></a>&nbsp;
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.3.6/UnsubTV-Setup-1.1.72.zip"><img alt="Download for Windows PC" src=".github/readme/btn-windows-en.svg" height="56"></a>&nbsp;
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.3.6/UnsubTV-3.3.6-186.apk"><img alt="Download the TV APK" src=".github/readme/btn-tv-en.svg" height="56"></a>
+<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/latest"><img alt="Download the latest version of Unsub TV" src=".github/readme/btn-latest-en.svg" height="56"></a>
 
-<sub>Unsub TV 3.3.6 · Companion 0.2.70 · Setup 1.1.72 · the phone or PC and the TV must be on the same home network</sub>
+<sub>Which file fits your device is in the table below · the phone or PC and the TV must be on the same home network</sub>
 
 <br>
 

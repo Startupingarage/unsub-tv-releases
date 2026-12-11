@@ -17,11 +17,9 @@
 
 <br><br>
 
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.3.6/UnsubTV-Companion-0.2.70.apk"><img alt="Скачать для телефона Android" src=".github/readme/btn-android-ru.svg" height="56"></a>&nbsp;
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.3.6/UnsubTV-Setup-1.1.72.zip"><img alt="Скачать для ПК с Windows" src=".github/readme/btn-windows-ru.svg" height="56"></a>&nbsp;
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.3.6/UnsubTV-3.3.6-186.apk"><img alt="Скачать TV APK" src=".github/readme/btn-tv-ru.svg" height="56"></a>
+<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/latest"><img alt="Скачать последнюю версию Unsub TV" src=".github/readme/btn-latest-ru.svg" height="56"></a>
 
-<sub>Unsub TV 3.3.6 · Companion 0.2.70 · Setup 1.1.72 · телефон или ПК и телевизор должны быть в одной домашней сети</sub>
+<sub>Что выбрать для своего устройства, смотри в таблице ниже · телефон или ПК и телевизор должны быть в одной домашней сети</sub>
 
 <br>
 
