@@ -19,7 +19,7 @@
 
 <a href="https://github.com/Startupingarage/unsub-tv-releases/releases/latest"><img alt="Download the latest version of Unsub TV" src=".github/readme/btn-latest-en.svg" height="56"></a>
 
-<sub>Which file fits your device is in the table below · the phone or PC and the TV must be on the same home network</sub>
+<sub>Install from Android or Windows · the phone or PC and the TV must be on the same home network</sub>
 
 <br>
 
@@ -37,84 +37,56 @@
 
 ## Quick start
 
-> [!IMPORTANT]
-> **The latest stable release includes installers, notes, and SHA-256 checksums.** [Open the release](https://github.com/Startupingarage/unsub-tv-releases/releases/latest)
+**[Stable release 3.3.12](https://github.com/Startupingarage/unsub-tv-releases/releases/tag/v3.3.12)** · [Checksums SHA-256](https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.3.12/SHA256SUMS.txt)
 
-### What to download
+- **Android phone** · [Companion 0.2.76](https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.3.12/UnsubTV-Companion-0.2.76.apk). Install the APK on your phone and choose **Set up a new TV**.
+- **Windows PC** · [Setup 1.1.78](https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.3.12/UnsubTV-Setup-1.1.78.zip). Extract the entire ZIP, run `UnsubTV-Setup.exe` and choose **New installation**.
+- **Manual TV update** · [Unsub TV 3.3.12](https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.3.12/UnsubTV-3.3.12-192.apk). Skip this download if you use either wizard.
 
-| Device | File in Releases | What it is |
-| :-- | :-- | :-- |
-| 📱 **Android phone** | `UnsubTV-Companion-<version>.apk` | **APK app for your phone.** Installs Unsub TV on the TV, updates it and works as a remote. **Recommended.** |
-| 💻 **Windows PC** | `UnsubTV-Setup-<version>.zip` | **Setup wizard for Windows.** Does the same from a PC. |
-| 📺 **The TV itself** | `UnsubTV-<version>.apk` | The bare TV app. Only for manual updates. |
-| 🔐 | `SHA256SUMS.txt` | Checksums if you want to verify the files. |
+Both installers include the TV app, Fixer TV and Unsub YouTube. Use an Android TV or Google TV device running Android 8.0 or later. Companion requires an Android phone running Android 8.0 or later. Your TV firmware determines whether you can change the default home screen.
 
-> [!TIP]
-> Companion and Setup already carry the latest TV APK inside. No need to download it separately.
+### Companion 0.2.76 on Android
 
-### Step 1. One network
+On Android 13 and later, glass edges refract the mountain backdrop. Older devices use frosted panels. On phones with an accelerometer, tilt the phone to move the scenery under the controls. Clear **⋮ → Tilt to move background** for a static view.
 
-Connect the phone or PC and the TV to **the same home router**. A guest network or "client isolation" in the router blocks the connection. A VPN on the phone or PC can block the local network too, so turn it off for the setup.
+<p align="center">
+<img width="29%" alt="My TV" src=".github/readme/3312/en/home.png">
+<img width="29%" alt="Reconnecting Wi-Fi" src=".github/readme/3312/en/wifi.png">
+<img width="29%" alt="Dedicated Groq key" src=".github/readme/3312/en/groq.png">
+</p>
 
-### Step 2. Get the installer
+### First installation from a phone
 
-<details open>
-<summary><b>📱 From an Android phone</b> &nbsp;<sub>recommended</sub></summary>
-<br>
+1. **Preparation.** Connect the phone to home Wi-Fi and the TV to the same router over Wi-Fi or Ethernet. Guest networks may isolate devices.
+2. **Connection.** On the TV, open Settings → System → About and press the build number seven times. Go back to System → Developer options, enable Wireless debugging and allow your home network. On your phone, tap **Find my TV** and match its IP address. Menu names vary by device.
+3. **Apps.** Review the selected TV and apps. Approve requests on the TV and wait for installation to finish.
+4. **Home screen.** Follow the prompts on the TV. If Unsub TV asks you to reconnect Wi-Fi, follow the steps below. Once setup succeeds, try the Home button.
+5. **Services.** You can skip VPN and Groq. Sign in to Unsub YouTube on the TV for personal recommendations. For a fresh Fixer TV setup without importing a profile, choose **Not needed, start fresh**.
 
-1. Download `UnsubTV-Companion-<version>.apk` from [Releases](https://github.com/Startupingarage/unsub-tv-releases/releases/latest) right on the phone.
-2. Open it. If Android asks for permission to install, allow it only for the app you opened the APK with (browser or Files).
-3. Launch **Unsub TV Companion** and choose **Set up a new TV**.
+#### Which port do I need?
 
-</details>
+- **Connection** uses the IP address and port on the main Wireless debugging screen. Enter them manually if discovery misses your TV.
+- **Pairing** uses the port and six-digit code in **Pair device with pairing code** on the TV. Enter both on your phone and keep the window open until the TV confirms pairing. Then return to the main address. If the code expires, open the window again.
+- If the TV only lists USB debugging, open **Where are Developer options?** in Companion. Network debugging support varies by device.
 
-<details>
-<summary><b>💻 From a Windows PC</b></summary>
-<br>
+#### When to forget Wi-Fi on the TV
 
-1. Download `UnsubTV-Setup-<version>.zip` from [Releases](https://github.com/Startupingarage/unsub-tv-releases/releases/latest).
-2. Extract the **whole** archive: the wizard won't start from inside the ZIP.
-3. Run `UnsubTV-Setup.exe` and choose **New installation**. If Windows warns about an unknown publisher, check the file against `SHA256SUMS.txt` first.
+**Only when Unsub TV reports a network saved during initial Android setup.** For a discovery problem, check your network and the current port first. Leave saved networks alone.
 
-</details>
+1. Make sure you know the Wi-Fi password. The TV will temporarily lose contact with the phone.
+2. On the TV, open Settings → Network & Internet, select the network saved during first setup and choose **Forget network**. Check saved networks out of range as well.
+3. Rejoin your home Wi-Fi. In Unsub TV settings, select Unsub TV as the home screen again.
+4. On the TV, open Wireless debugging. In Companion, select **My TV is back online** and scan again. Check the current address and port, as both can change. Your apps remain installed.
 
-<img alt="Companion for Android and Setup for Windows" src=".github/readme/shots/en/companion.jpg" width="100%">
+#### Optional services
 
-### Step 3. Connect the TV
+- **Groq** finds films from descriptions. Select **Create API Key** to make [a dedicated key for Unsub TV](https://console.groq.com/keys). Paste the full key into the Groq field on your phone. Title search works without it.
+- **TMDB** adds recommendations. Connect to the TV and open **⋮ → TMDB key** to see the instructions. Without a key, Similar uses Fixer TV.
+- **VPN** uses an Amnezia profile issued by your VPN server. Manage it under **VPN and server**.
 
-The wizard shows where to turn on **Wireless debugging** on the TV. A couple of things people trip over:
+### Updates
 
-- The **connection address** is on the main Wireless debugging screen.
-- The **pairing address and six-digit code** are in a separate "Pair device with pairing code" window. Open it when the wizard asks and keep it open until it's confirmed.
-- Accept the request on the TV.
-
-### Step 4. Done
-
-Wait for the wizard's final screen: "preparing the file" doesn't mean it's installed yet. Optional steps can be skipped and done later during an update. Then press <kbd>Home</kbd> on the remote and you're in Unsub TV. 🍿
-
-<details>
-<summary><b>🔄 How to update</b></summary>
-<br>
-
-- **Right on the TV.** From 3.3.0 on: open the bell on the home screen and choose **Check**. The new version installs over the old one.
-- **From a phone or PC.** Grab the latest Companion or Setup from [Releases](https://github.com/Startupingarage/unsub-tv-releases/releases/latest) and choose **Update Unsub TV**.
-
-Settings, lists and app sign-ins stay.
-
-</details>
-
-<details>
-<summary><b>🧯 Can't connect?</b></summary>
-<br>
-
-- Make sure both devices are on the same network and it's not guest Wi-Fi.
-- Turn off the VPN on the phone or PC and on the TV while connecting.
-- After a TV reboot the debugging port may change. Refresh the search in the wizard or enter the current address from the debugging screen.
-- If the devices are already paired, you don't need the code again: the connection address is enough.
-
-</details>
-
-**Requirements:** Android TV or Google TV with Android 8.0+ (API 26). The Companion needs Android 8.0+ too.
+Open the bell on the TV and select **Check**, or choose **Update Unsub TV** in Companion or Setup. Installing over the existing app preserves settings and lists. To stay on stable builds, select the stable channel in Companion’s ⋮ menu or clear **Include test releases** in Setup.
 
 <img src=".github/readme/divider.svg" width="100%" alt="">
 
@@ -183,7 +155,7 @@ You pay for five to seven services, then spend the evening jumping between five 
 
 ## Glass
 
-In 3.3 buttons, chips and panels turned to glass, and the focus highlight flows from element to element as you move with the remote. The focused poster grows a little and casts a soft shadow.
+On movie pages, contour lines fade out before they reach the artwork. Glass highlights move with the focus as you use the remote. The focused poster grows a little and casts a soft shadow.
 
 <img alt="Settings: Screen and sound with appearance, glass effects and screensaver preview" src=".github/readme/shots/en/settings.jpg" width="100%">
 
@@ -199,7 +171,16 @@ Glass clock digits over a living Topography relief. When the minute changes, a p
 
 Try it on your TV: **Settings → Screen and sound → Screensaver preview**. Your own photos can be turned on there too.
 
-**Settings → Screen and sound → Screensaver quality**: Auto, Light, Standard or Ultra. In Auto the screensaver measures its frame times and picks what the box can handle. This setting is separate from the glass effects.
+Choose one of ten palettes under **Settings → Screen and sound → Colour theme**. The four additions are Ultraviolet and Moonlight on the top row, Champagne and Sakura below. The colour applies to interface accents and to the terrain the next time the screensaver starts.
+
+Under **Screensaver quality**, choose Auto, Light, Standard or Ultra. On compatible Android 13+ devices, Ultra targets 1920 × 1080 at 30 fps. A brighter wave passes under the glass clock as the digits change. If playback stutters, switch to Auto. This setting is independent of menu glass effects.
+
+<p align="center">
+<img width="49%" src=".github/readme/3312/ultraviolet.png" alt="Ultraviolet">
+<img width="49%" src=".github/readme/3312/moonlight.png" alt="Moonlight"><br>
+<img width="49%" src=".github/readme/3312/champagne.png" alt="Champagne">
+<img width="49%" src=".github/readme/3312/sakura.png" alt="Sakura">
+</p>
 
 <img src=".github/readme/divider.svg" width="100%" alt="">
 
@@ -281,6 +262,7 @@ Android TV and Google TV boxes and TVs with Android 8.0 or later. The main test 
 - [x] New home screen with a big hero card
 - [x] Glass interface and the Ultra mode
 - [x] Screensaver with a living relief and a glass clock
+- [x] Ten colour themes and guided Wi-Fi recovery in Companion
 - [x] Updates right from the TV
 
 <img src=".github/readme/divider.svg" width="100%" alt="">
@@ -299,7 +281,7 @@ Unsub TV is proprietary. All rights reserved. Third-party components keep their 
 
 The screensaver background is based on the Topography component from [React Bits](https://github.com/DavidHDev/react-bits) by David Haz (MIT + Commons Clause, [license](https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md)).
 
-Screenshots and recordings come from an Android TV emulator with demonstration data. Showcase posters and stills come from the Blender open movies: Sintel, Big Buck Bunny, Tears of Steel (CC BY 3.0, Blender Foundation), Cosmos Laundromat (CC BY 4.0, Blender Institute), Sprite Fright (CC BY 4.0, Blender Studio), Elephants Dream (CC BY 2.5, Orange Open Movie Project). The YouTube video titles in the showcase are made up. Photographs from Wikimedia Commons: Kevin M. Gill (CC BY 4.0), Giles Laurent (CC BY-SA 4.0).
+Screenshots and recordings use Android TV and phone emulators with demo data. Showcase posters and stills come from the Blender open movies: Sintel, Big Buck Bunny, Tears of Steel (CC BY 3.0, Blender Foundation), Cosmos Laundromat (CC BY 4.0, Blender Institute), Sprite Fright (CC BY 4.0, Blender Studio), Elephants Dream (CC BY 2.5, Orange Open Movie Project). The YouTube video titles in the showcase are made up. Photographs from Wikimedia Commons: Kevin M. Gill (CC BY 4.0), Giles Laurent (CC BY-SA 4.0).
 
 <div align="center">
 <br>
