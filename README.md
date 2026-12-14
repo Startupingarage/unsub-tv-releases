@@ -165,7 +165,7 @@
     <td width="33%" valign="top">
       <img src=".github/readme/shots/ru/voice-results.jpg" alt="Результаты голосового поиска">
       <h3>🎙️ Просто скажи</h3>
-      Нажми микрофон и назови фильм. С ключом Groq можно искать по описанию. Попробуй сказать <i>«старая фантастика»</i>.
+      Нажми микрофон и назови фильм. С ключом Groq можно искать по описанию. Попробуй сказать <i>«научная фантастика»</i>.
     </td>
     <td width="33%" valign="top">
       <img src=".github/readme/shots/ru/lists.jpg" alt="Мои списки">
@@ -335,11 +335,11 @@ Unsub TV бесплатный и таким останется. Если он с
 
 Unsub TV распространяется по закрытой лицензии. Все права защищены. Сторонние компоненты сохраняют свои лицензии.
 
-Экраны тура и заставка сняты на эмуляторе Android TV в тестовой сборке Unsub TV 3.3.16 с демонстрационными данными. Фотографии с Wikimedia Commons предоставили Kevin M. Gill, Jakub Hałun (CC BY 4.0), Michal Klajban, Giles Laurent, Gerda Arendt (CC BY-SA 4.0), Sonse (CC BY 2.0), NASA (общественное достояние). Постеры фильмов в туре — общественное достояние.
+Тур и заставка сняты на эмуляторе Android TV в тестовой сборке Unsub TV 3.3.16. Фильмы, история просмотра и приложения подобраны для демонстрации интерфейса. На твоем ТВ состав рядов зависит от установленных приложений и твоих списков.
 
 Фон заставки основан на компоненте Topography из [React Bits](https://github.com/DavidHDev/react-bits) David Haz (MIT + Commons Clause, [лицензия](https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md)).
 
-Скриншоты и записи сделаны на эмуляторах Android TV и телефона с демонстрационными данными. Постеры и кадры в витрине взяты из открытых фильмов Blender — Sintel, Big Buck Bunny, Tears of Steel (CC BY 3.0, Blender Foundation), Cosmos Laundromat (CC BY 4.0, Blender Institute), Sprite Fright (CC BY 4.0, Blender Studio), Elephants Dream (CC BY 2.5, Orange Open Movie Project). Названия роликов YouTube в витрине вымышлены. Фото с Wikimedia Commons — Kevin M. Gill (CC BY 4.0), Giles Laurent (CC BY-SA 4.0).
+В туре видны постер [«Интерстеллара»](https://www.themoviedb.org/movie/157336-interstellar?language=ru-RU), обложки из статей о фильмах в Википедии и превью роликов [GoPro](https://www.youtube.com/watch?v=wTcNtgA6gHs) и [Costa Rica in 4K](https://www.youtube.com/watch?v=LXb3EKWsInQ). Права на постеры, превью и значки приложений принадлежат их владельцам.
 
 <div align="center">
 <br>

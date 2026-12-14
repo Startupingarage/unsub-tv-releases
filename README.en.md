@@ -165,7 +165,7 @@ You pay for five to seven services, then spend the evening jumping between five 
     <td width="33%" valign="top">
       <img src=".github/readme/shots/en/voice-results.jpg" alt="Voice search results">
       <h3>🎙️ Just say it</h3>
-      Press the mic button and say a title. With a Groq key you can also search by description. Try saying <i>“classic sci-fi”</i>.
+      Press the mic button and say a title. With a Groq key you can also search by description. Try saying <i>“science fiction”</i>.
     </td>
     <td width="33%" valign="top">
       <img src=".github/readme/shots/en/lists.jpg" alt="My shelf">
@@ -335,11 +335,11 @@ Unsub TV is free and always will be. If it saved you a subscription or two, ⭐ 
 
 Unsub TV is proprietary. All rights reserved. Third-party components keep their own licenses.
 
-The tour and screensaver show a test build of Unsub TV 3.3.16 on an Android TV emulator with demo data. Wikimedia Commons photographs by Kevin M. Gill, Jakub Hałun (CC BY 4.0), Michal Klajban, Giles Laurent, Gerda Arendt (CC BY-SA 4.0), Sonse (CC BY 2.0), NASA (public domain). The film posters in the tour are in the public domain.
+The tour and screensaver were captured on an Android TV emulator running a test build of Unsub TV 3.3.16. The films, watch history and app shortcuts are examples. Your home screen reflects your own apps and lists.
 
 The screensaver background is based on the Topography component from [React Bits](https://github.com/DavidHDev/react-bits) by David Haz (MIT + Commons Clause, [license](https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md)).
 
-Screenshots and recordings use Android TV and phone emulators with demo data. Showcase posters and stills come from the Blender open movies — Sintel, Big Buck Bunny, Tears of Steel (CC BY 3.0, Blender Foundation), Cosmos Laundromat (CC BY 4.0, Blender Institute), Sprite Fright (CC BY 4.0, Blender Studio), Elephants Dream (CC BY 2.5, Orange Open Movie Project). The YouTube video titles in the showcase are made up. Photographs from Wikimedia Commons — Kevin M. Gill (CC BY 4.0), Giles Laurent (CC BY-SA 4.0).
+The tour features the [Interstellar poster](https://www.impawards.com/2014/interstellar_ver2.html), poster art from Wikipedia film articles and video thumbnails from [GoPro](https://www.youtube.com/watch?v=wTcNtgA6gHs) and [Costa Rica in 4K](https://www.youtube.com/watch?v=LXb3EKWsInQ). Film posters, video thumbnails and app icons belong to their respective owners.
 
 <div align="center">
 <br>
