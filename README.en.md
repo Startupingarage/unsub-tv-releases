@@ -1,53 +1,132 @@
-[Русский](README.md) · **English**
-
-[![Unsub TV · Films, series and YouTube on one screen](.github/readme/unsub-en.svg)][all]
-
 <div align="center">
 
-[![Newest release including alpha][preview-badge]][all] &nbsp; [![Stable release][stable-badge]][stable]
+<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/latest">
+  <picture>
+    <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset=".github/readme/studio/hero-en-mobile-still.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset=".github/readme/studio/hero-en-still.svg">
+    <source media="(max-width: 640px)" srcset=".github/readme/studio/hero-en-mobile.svg">
+    <img src=".github/readme/studio/hero-en.svg" alt="Unsub TV · Home, search, watchlists and a glass clock on Android TV and Google TV" width="100%">
+  </picture>
+</a>
 
-[**Get the alpha**][all] &nbsp; · &nbsp; [**Stable release**][stable] &nbsp; · &nbsp; [First installation](#first-installation) &nbsp; · &nbsp; [Troubleshooting](#troubleshooting)
+[Русский](README.md) · **English** · **Free** · Android 8+
+
+<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/latest"><img src="https://img.shields.io/github/v/release/Startupingarage/unsub-tv-releases?sort=date&amp;style=flat-square&amp;label=Stable&amp;labelColor=202642&amp;color=bed4ff" alt="Latest stable release"></a> <a href="https://github.com/Startupingarage/unsub-tv-releases/releases"><img src="https://img.shields.io/github/v/release/Startupingarage/unsub-tv-releases?include_prereleases&amp;sort=date&amp;style=flat-square&amp;label=Preview&amp;labelColor=202642&amp;color=d1bcff" alt="Newest release, including alpha builds"></a> <a href="https://github.com/Startupingarage/unsub-tv-releases/releases"><img src="https://img.shields.io/github/downloads/Startupingarage/unsub-tv-releases/total?style=flat-square&amp;label=Downloads&amp;labelColor=202642&amp;color=9fcaff" alt="Total asset downloads"></a>
+
+[**Download stable**][stable] · [**All releases and alphas**][all]
+
+<a href="#android"><img src=".github/readme/studio/android.svg" alt="Install from an Android phone" width="31%"></a> <a href="#windows"><img src=".github/readme/studio/windows.svg" alt="Install from a Windows PC" width="31%"></a> <a href="#tv-apk"><img src=".github/readme/studio/tv.svg" alt="Install directly on your TV" width="31%"></a>
+
+[Setup](#setup) · [Remote](#remote) · [Screensaver](#screensaver) · [Help](#help)
 
 </div>
 
-**Unsub TV** replaces the Home screen on Android TV and Google TV. Resume a film, build lists, search by voice and launch apps with your remote. You can restore the original Home screen in Settings.
+## Tour
 
-## Choose a download
+Press <kbd>Home</kbd> to bring up films, YouTube recommendations and your favourite apps. **Unsub TV** remembers where you stopped and keeps titles you saved for later in My lists. You can [bring back the original Home screen](#help) at any time.
 
-**Already have Unsub TV?** Open the **bell → Check** on the TV and select the update. Your lists and settings stay in place. Read the changes under **Settings → System → About → What’s new**.
+![A film in focus on the Unsub TV home screen](.github/readme/shots/en/home-movie.jpg)
 
-**First time?** Open the [release list including alpha builds][all] or the [latest stable release][stable]. Expand **Assets** under the release you want and download one file.
+**Already using Unsub TV?** On your TV, open the **bell → Check** and confirm the update. Your lists and settings stay in place. Find the release history under **Settings → System → About → What’s new**.
 
-| Start on | File | First step |
-| --- | --- | --- |
-| Android phone | <code>UnsubTV-Companion-*.apk</code> | Install on the phone and select **Install on a new TV**. |
-| Windows PC | <code>UnsubTV-Setup-*.zip</code> | Extract the whole archive, run <code>UnsubTV-Setup.exe</code> and choose **New installation**. |
-| TV only | <code>UnsubTV-*.apk</code> | For manual installation of Home without a wizard. The version number follows <code>UnsubTV-</code> directly. |
+**On the alpha channel**, Unsub TV prepares glass effects and cached posters before the first visit to film details. Open **All apps** to try [built-in TikTok over VPN](#tiktok-and-vpn).
 
-Both installers contain the TV app, Fixer TV and Unsub YouTube. The TV and Android Companion require Android 8.0 or later. Home replacement depends on the TV firmware. Once setup is complete, you can turn off the phone or PC.
+## Setup
 
-> **In the alpha**, portrait posters show more of the top of the frame. Glass menus reveal the artwork underneath, and a change of clock digits sends waves of light across the screensaver. Open **All apps → TikTok** for built-in playback. [Set up the tunnel](#tiktok-and-vpn)
+Choose the [stable release][stable] for everyday use or [browse alpha releases][all] to try new features early. Expand **Assets** at the bottom of the release. You only need **one file**.
 
-![Unsub TV home with a featured movie](.github/readme/shots/en/home-movie.jpg)
+### Android
 
-## First installation
+**The easiest way to get started.** Download `UnsubTV-Companion-*.apk` from [stable release assets][stable] to your Android phone, install Companion and select **Set up a new TV**. You can use the phone as a remote afterwards.
 
-1. **Use one router.** Your phone or computer needs to be able to reach the TV. The TV can use Ethernet. Guest Wi-Fi may isolate devices.
-2. **On the TV, open developer options.** Under **Settings → System → About**, press the build number seven times. Go back to **System → Developer options**, enable **Wireless debugging** and allow it for your home network.
-3. **Find the TV in the installer.** Check the model and address. Confirm prompts on the TV. If prompted for a code, open **Pair device with pairing code** on the TV and keep the window open until pairing finishes.
-4. **Choose apps.** Wait for each installation to finish. Follow the prompts to set Home and test your **Home** button. Reconnect Wi-Fi only if the installer explicitly asks.
-5. **Finish setup.** Groq and VPN can wait. Sign in to your Unsub YouTube profile on the TV for personal recommendations. When starting Fixer TV without importing data, choose to start fresh.
+### Windows
+
+Download `UnsubTV-Setup-*.zip` from [stable release assets][stable] to your PC. Extract **the entire archive**, run `UnsubTV-Setup.exe` from the extracted folder and choose **New installation**.
+
+### TV APK
+
+To install just the Home app manually, download `UnsubTV-<version>-<build>.apk` from [stable release assets][stable] on your TV. Look for a number immediately after `UnsubTV-`. The file with `Companion` in its name is for your phone.
+
+> [!TIP]
+> Companion and Setup both include Unsub TV, Fixer TV and Unsub YouTube. You can skip the separate TV APK when using either installer. Your TV and Android phone need Android 8.0 or later. Home replacement depends on the TV firmware.
+
+### Connect your TV to the installer
+
+1. **Use one home network.** Connect the phone or PC and the TV to the same router. Ethernet works for the TV. Guest Wi-Fi may prevent your devices from seeing each other.
+2. **Enable debugging on the TV.** Open **Settings → System → About** and press the build number seven times. Go back to **System → Developer options**, enable **Wireless debugging** and allow it on your home network.
+3. **Pair the devices.** In the installer, check the TV model and address. If prompted for a code, open **Pair device with pairing code** on the TV and leave the dialog open until pairing finishes. Use the port in the code dialog for pairing and the port on the main debugging screen for connecting. Enter the values shown on your TV.
+
+   ![Example. The same IP with port 37211 for connecting and port 39841 for pairing.](.github/readme/studio/ports-en.svg)
+
+4. **Choose apps.** Confirm the prompts on your TV and wait for each app to finish installing. Set Unsub TV as the Home screen and test the <kbd>Home</kbd> button.
+5. **Start watching.** Sign in to your Unsub YouTube profile for personal recommendations. When opening Fixer TV without importing data, choose to start fresh. Groq and VPN can wait. You can now turn off your phone or PC.
+
+> [!IMPORTANT]
+> **Forget a Wi-Fi network only if the installer explicitly asks during Home setup.** Make sure you know the password first. If discovery fails, leave the network in place. [How to reconnect](#help)
 
 <p align="center">
-<img src=".github/readme/3312/en/home.png" width="30%" alt="Companion home">
-<img src=".github/readme/3312/en/wifi.png" width="30%" alt="Wi-Fi reconnection">
-<img src=".github/readme/3312/en/groq.png" width="30%" alt="Adding a Groq key">
+  <img src=".github/readme/3312/en/home.png" width="31%" alt="Companion home and setup options">
+  <img src=".github/readme/3312/en/wifi.png" width="31%" alt="Password check before reconnecting Wi-Fi">
+  <img src=".github/readme/3312/en/groq.png" width="31%" alt="Adding a dedicated Groq key">
 </p>
 
-### Troubleshooting
+## Remote
+
+**Remember the plot but forgot the title?** With Groq connected, press the microphone and ask for “an animated film about a dragon”. Title search works without a key. To type on your phone, scan the QR code on the search screen.
+
+<p align="center">
+  <img src=".github/readme/shots/en/voice-results.jpg" width="49%" alt="Voice search results for a film description">
+  <img src=".github/readme/shots/en/movie.jpg" width="49%" alt="Film details, playback, lists and trailers">
+</p>
+
+- Hold <kbd>OK</kbd> on a recommendation to open details, save it for later, mark it as watched or find similar titles.
+- Press <kbd>Menu</kbd> on Home to refresh recommendations.
+- Open **My lists** to resume watching or find titles you saved.
 
 <details>
-<summary><b>The TV is missing or the code fails</b></summary>
+<summary><b>See My lists and the lower rows on Home</b></summary>
+
+<p align="center">
+  <img src=".github/readme/shots/en/lists.jpg" width="49%" alt="My lists with saved films">
+  <img src=".github/readme/shots/en/home-rows.jpg" width="49%" alt="Continue watching and watch later rows">
+</p>
+
+</details>
+
+## Screensaver
+
+When a clock digit changes, a wave of light rolls across the terrain. Pick one of ten palettes under **Settings → Screen and sound → Colour theme**, then open **Screensaver preview** to see it on your TV.
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset=".github/readme/3312/moonlight.png">
+  <img src=".github/readme/anim/screensaver.webp" width="100%" alt="Glass clock and waves of light across the screensaver">
+</picture>
+
+Set **Glass effects** and **Screensaver quality** separately. Start with **Auto**. Try **Light** on slower hardware, or **Full** and **Ultra** on faster devices. Ultra refraction requires Android 13 or later and hardware rendering. You can also use photos as your background.
+
+<details>
+<summary><b>See four screensaver palettes</b></summary>
+
+<p>
+<img src=".github/readme/3312/ultraviolet.png" width="49%" alt="Ultraviolet">
+<img src=".github/readme/3312/moonlight.png" width="49%" alt="Moonlight">
+<img src=".github/readme/3312/champagne.png" width="49%" alt="Champagne">
+<img src=".github/readme/3312/sakura.png" width="49%" alt="Sakura">
+</p>
+
+</details>
+
+## Help
+
+<details>
+<summary><b>How do I restore the original Home screen?</b></summary>
+
+Open **Settings → Home screen → Home display → Factory mode**. To switch back, open Unsub TV from your apps and select Unsub TV in the same menu.
+
+</details>
+
+<details>
+<summary><b>Which port do I need if the TV is missing or pairing fails?</b></summary>
 
 For the connection, use the IP address and port on the main **Wireless debugging** page. Enter them manually if discovery fails.
 
@@ -91,37 +170,6 @@ Select the stable channel in Companion’s **⋮** menu or clear **Include test 
 - **Existing profile.** The installer keeps it. Add any missing apps to the list routed through Amnezia, reconnect the VPN and run the check again under **VPN and server**.
 - **Standalone apps.** Android TV 11 and later support optional OpenTikTok with an independent route check. The installer opens Google Play on the TV for Instagram TV. If available, install it and return for verification. You can skip this step.
 
-## Home and remote
-
-<p>
-<img src=".github/readme/shots/en/movie.jpg" width="49%" alt="Movie details">
-<img src=".github/readme/shots/en/voice-results.jpg" width="49%" alt="Voice search results">
-</p>
-
-Hold **OK** on a recommendation to see more actions, save it for later, mark it as watched or find similar titles. **Menu** refreshes recommendations. Open **My lists** to resume playback or find saved titles. Scan the TV’s QR code to type on your phone.
-
-Use the microphone for voice search. With Groq you can also search by description, for example “Science fiction set in space from the seventies”.
-
-## Glass and screensaver
-
-Open **Settings → Display and sound → Glass effects**. Start with **Auto**. **Light** suits slower devices. **Full** and **Ultra** are available on more powerful hardware. Ultra refraction requires Android 13 and hardware rendering.
-
-![Glass clock and waves on the screensaver terrain](.github/readme/anim/screensaver.webp)
-
-Screensaver quality has its own setting. Open **Screensaver preview** to check motion on your TV. The same section lets you choose photos and one of ten theme palettes.
-
-<details>
-<summary><b>See four screensaver palettes</b></summary>
-
-<p>
-<img src=".github/readme/3312/ultraviolet.png" width="49%" alt="Ultraviolet">
-<img src=".github/readme/3312/moonlight.png" width="49%" alt="Moonlight">
-<img src=".github/readme/3312/champagne.png" width="49%" alt="Champagne">
-<img src=".github/readme/3312/sakura.png" width="49%" alt="Sakura">
-</p>
-
-</details>
-
 ## Privacy
 
 Settings, lists, recent titles and cached recommendations stay on the TV. Android Keystore protects your Groq key. Search by description sends your query to Groq. Voice input uses the TV’s system speech recognizer.
@@ -130,7 +178,8 @@ Settings, lists, recent titles and cached recommendations stay on the TV. Androi
 
 Unsub TV is free. If you find it useful, star the repository or share the [releases page][all].
 
-## License and credits
+<details>
+<summary><b>License and credits</b></summary>
 
 Unsub TV is proprietary. All rights reserved. Third-party components keep their own licenses.
 
@@ -138,10 +187,10 @@ The screensaver background is based on the Topography component from [React Bits
 
 Screenshots and recordings use Android TV and phone emulators with demo data. Showcase posters and stills come from the Blender open movies — Sintel, Big Buck Bunny, Tears of Steel (CC BY 3.0, Blender Foundation), Cosmos Laundromat (CC BY 4.0, Blender Institute), Sprite Fright (CC BY 4.0, Blender Studio), Elephants Dream (CC BY 2.5, Orange Open Movie Project). The YouTube video titles in the showcase are made up. Photographs from Wikimedia Commons — Kevin M. Gill (CC BY 4.0), Giles Laurent (CC BY-SA 4.0).
 
-[Back to top ↑](#readme)
+</details>
+
+[Back to top ↑](README.en.md)
 
 [all]: https://github.com/Startupingarage/unsub-tv-releases/releases
 [stable]: https://github.com/Startupingarage/unsub-tv-releases/releases/latest
 [sums]: https://github.com/Startupingarage/unsub-tv-releases/releases/latest/download/SHA256SUMS.txt
-[preview-badge]: https://img.shields.io/github/v/release/Startupingarage/unsub-tv-releases?include_prereleases&sort=date&style=for-the-badge&label=Preview&labelColor=1b2647&color=abcaff
-[stable-badge]: https://img.shields.io/github/v/release/Startupingarage/unsub-tv-releases?sort=date&style=for-the-badge&label=Stable&labelColor=1b2647&color=c3b9ff
