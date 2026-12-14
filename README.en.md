@@ -33,7 +33,7 @@
 
 <br>
 
-<img alt="Unsub TV on a TV: home screen, focused movie, film details, My shelf, voice search results, more rows" src=".github/readme/tour-en.svg" width="100%">
+<img alt="Unsub TV on a TV: home screen, focused movie, film details, My shelf, voice assistant with an active microphone, search results, more rows" src=".github/readme/tour-en.svg" width="100%">
 
 </div>
 
@@ -163,9 +163,9 @@ You pay for five to seven services, then spend the evening jumping between five 
       Recommendations from YouTube and films next to your favorite apps. Focus glows, so you see it from the couch.
     </td>
     <td width="33%" valign="top">
-      <img src=".github/readme/shots/en/voice-results.jpg" alt="Voice search results">
+      <img src=".github/readme/shots/en/voice.jpg" alt="Voice assistant with the microphone active">
       <h3>🎙️ Just say it</h3>
-      Press the mic button and say a title. With a Groq key you can also search by description. Try saying <i>“science fiction”</i>.
+      Press the mic button and say a title. With a Groq key you can also search by description. See the results for <a href=".github/readme/shots/en/voice-results.jpg">“science fiction”</a>.
     </td>
     <td width="33%" valign="top">
       <img src=".github/readme/shots/en/lists.jpg" alt="My shelf">
