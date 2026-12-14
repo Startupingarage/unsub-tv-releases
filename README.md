@@ -339,7 +339,7 @@ Unsub TV распространяется по закрытой лицензии
 
 Фон заставки основан на компоненте Topography из [React Bits](https://github.com/DavidHDev/react-bits) David Haz (MIT + Commons Clause, [лицензия](https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md)).
 
-В туре видны постер [«Интерстеллара»](https://www.themoviedb.org/movie/157336-interstellar?language=ru-RU), обложки из статей о фильмах в Википедии и превью роликов [GoPro](https://www.youtube.com/watch?v=wTcNtgA6gHs) и [Costa Rica in 4K](https://www.youtube.com/watch?v=LXb3EKWsInQ). Права на постеры, превью и значки приложений принадлежат их владельцам.
+В туре видны постер [«Интерстеллара»](https://www.themoviedb.org/movie/157336-interstellar?language=ru-RU) и обложки из статей о фильмах в Википедии. Превью YouTube взяты с каналов [Лапенко](https://www.youtube.com/watch?v=ecbnFDl5mLI), [Wylsacom](https://www.youtube.com/watch?v=Va_6xM5XXJQ), [AcademeG](https://www.youtube.com/watch?v=FxbscVTke5Y), [Вписка](https://www.youtube.com/watch?v=7IJay3n2Vtw) и [Кинопоиск](https://www.youtube.com/watch?v=8TDGWn4Pg14). Права на постеры, превью и значки приложений принадлежат их владельцам.
 
 <div align="center">
 <br>
