@@ -1,0 +1,32 @@
+name: Refresh README downloads
+on:
+  release:
+    types: [published, edited, released, prereleased, unpublished, deleted]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: readme-downloads
+  cancel-in-progress: false
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: main
+      - name: Resolve release files for both languages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/scripts/readme_downloads.py
+      - name: Commit only changed links
+        run: |
+          if git diff --quiet -- README.md README.en.md; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh README download links" -- README.md README.en.md
+          git push origin HEAD:main
