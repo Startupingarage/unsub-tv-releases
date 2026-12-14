@@ -11,10 +11,10 @@
 [Русский](README.md) · **English**
 
 <p align="center">
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases"><img alt="Latest version including pre-releases" src="https://img.shields.io/github/v/release/Startupingarage/unsub-tv-releases?include_prereleases&sort=date&style=for-the-badge&label=version&color=3ddc97&labelColor=0d1311"></a>
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/Startupingarage/unsub-tv-releases/total?style=for-the-badge&label=downloads&color=1fb5c9&labelColor=0d1311"></a>
-<img alt="Android TV 8.0+" src="https://img.shields.io/badge/Android%20TV-8.0%2B-7b5cff?style=for-the-badge&labelColor=0d1311">
-<img alt="Price: free" src="https://img.shields.io/badge/price-%240%20forever-3ddc97?style=for-the-badge&labelColor=0d1311">
+<a href="https://github.com/Startupingarage/unsub-tv-releases/releases"><img alt="Latest version including pre-releases" src="https://img.shields.io/github/v/release/Startupingarage/unsub-tv-releases?include_prereleases&sort=date&style=for-the-badge&label=version&color=92baff&labelColor=131d32"></a>
+<a href="https://github.com/Startupingarage/unsub-tv-releases/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/Startupingarage/unsub-tv-releases/total?style=for-the-badge&label=downloads&color=adc8f6&labelColor=131d32"></a>
+<img alt="Android TV 8.0+" src="https://img.shields.io/badge/Android%20TV-8.0%2B-a6a8f4?style=for-the-badge&labelColor=131d32">
+<img alt="Price: free" src="https://img.shields.io/badge/price-%240%20forever-a2ceff?style=for-the-badge&labelColor=131d32">
 </p>
 
 <br><br>
@@ -33,7 +33,7 @@
 
 <br>
 
-<img alt="Unsub TV on a TV: home screen, focused movie, movie actions, My lists, voice search results, more rows" src=".github/readme/tour-en.svg" width="100%">
+<img alt="Unsub TV on a TV: home screen, focused movie, film details, My shelf, voice search results, more rows" src=".github/readme/tour-en.svg" width="100%">
 
 </div>
 
@@ -165,11 +165,11 @@ You pay for five to seven services, then spend the evening jumping between five 
     <td width="33%" valign="top">
       <img src=".github/readme/shots/en/voice-results.jpg" alt="Voice search results">
       <h3>🎙️ Just say it</h3>
-      Press the mic on the remote and say a title. With a Groq key you can also search by description, like <i>“classic sci-fi”</i>, <i>“a comedy for tonight”</i>.
+      Press the mic button and say a title. With a Groq key you can also search by description. Try saying <i>“classic sci-fi”</i>.
     </td>
     <td width="33%" valign="top">
-      <img src=".github/readme/shots/en/lists.jpg" alt="My lists">
-      <h3>🔖 My lists</h3>
+      <img src=".github/readme/shots/en/lists.jpg" alt="My shelf">
+      <h3>🔖 My shelf</h3>
       Watch later, continue watching, watched and “don’t suggest”. Everything stays on the TV.
     </td>
   </tr>
@@ -196,7 +196,7 @@ You pay for five to seven services, then spend the evening jumping between five 
 <summary><b>Film details and Ultra glass</b></summary>
 <br>
 
-Highlight **Open details** on Home, or hold <kbd>OK</kbd> in Search or My lists. Unsub TV starts reading the full-size poster from its cache. If it is missing, the app requests it when you open details.
+Highlight **Open details** on Home, or hold <kbd>OK</kbd> in Search or My shelf. Unsub TV starts reading the full-size poster from its cache. If it is missing, the app requests it when you open details.
 
 On Ultra, Unsub TV prepares the glass panel and buttons in advance. The update dialog and What’s new refract the blurred Home screen all the way to the edges. [Read the 3.3.16 release notes](https://github.com/Startupingarage/unsub-tv-releases/releases/tag/v3.3.16).
 
@@ -209,8 +209,8 @@ On Ultra, Unsub TV prepares the glass panel and buttons in advance. The update d
 When a clock digit changes, a wave of light rolls across the terrain. Pick one of ten palettes under **Settings → Screen and sound → Colour theme**, then open **Screensaver preview** to see it on your TV.
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset=".github/readme/3312/moonlight.png">
-  <img src=".github/readme/anim/screensaver.webp" width="100%" alt="Glass clock and waves of light across the screensaver">
+  <source media="(prefers-reduced-motion: reduce)" srcset=".github/readme/shots/en/screensaver.jpg">
+  <img src=".github/readme/anim/screensaver-en.webp" width="100%" alt="Glass clock and waves of light across the screensaver">
 </picture>
 
 Set **Glass effects** and **Screensaver quality** separately. Start with **Auto**. Try **Light** on slower hardware, or **Full** and **Ultra** on faster devices. Ultra refraction requires Android 13 or later and hardware rendering. You can also use photos as your background.
@@ -316,7 +316,7 @@ Android TV and Google TV boxes and TVs with Android 8.0 or later. The main test 
 - [x] English and Russian in the TV app, Android Companion and Windows Setup
 - [x] Install and update from a phone or a PC
 - [x] Voice search and search by description
-- [x] My lists with watch later, continue, watched, don’t suggest
+- [x] My shelf with watch later, continue, watched, don’t suggest
 - [x] New home screen with a big hero card
 - [x] Updates from the bell and release history on the TV
 - [x] Glass clock, ten palettes and separate screensaver quality controls
@@ -335,7 +335,7 @@ Unsub TV is free and always will be. If it saved you a subscription or two, ⭐ 
 
 Unsub TV is proprietary. All rights reserved. Third-party components keep their own licenses.
 
-The animated tour uses demo data and Wikimedia Commons photographs by Kevin M. Gill, Jakub Hałun (CC BY 4.0), Michal Klajban, Giles Laurent, Gerda Arendt (CC BY-SA 4.0), Sonse (CC BY 2.0), NASA (public domain). The film posters in the tour are in the public domain.
+The tour and screensaver show a test build of Unsub TV 3.3.16 on an Android TV emulator with demo data. Wikimedia Commons photographs by Kevin M. Gill, Jakub Hałun (CC BY 4.0), Michal Klajban, Giles Laurent, Gerda Arendt (CC BY-SA 4.0), Sonse (CC BY 2.0), NASA (public domain). The film posters in the tour are in the public domain.
 
 The screensaver background is based on the Topography component from [React Bits](https://github.com/DavidHDev/react-bits) by David Haz (MIT + Commons Clause, [license](https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md)).
 

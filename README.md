@@ -11,10 +11,10 @@
 **Русский** · [English](README.en.md)
 
 <p align="center">
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases"><img alt="Свежая версия, включая альфа-выпуски" src="https://img.shields.io/github/v/release/Startupingarage/unsub-tv-releases?include_prereleases&sort=date&style=for-the-badge&label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&color=3ddc97&labelColor=0d1311"></a>
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases"><img alt="Скачивания" src="https://img.shields.io/github/downloads/Startupingarage/unsub-tv-releases/total?style=for-the-badge&label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F&color=1fb5c9&labelColor=0d1311"></a>
-<img alt="Android TV 8.0+" src="https://img.shields.io/badge/Android%20TV-8.0%2B-7b5cff?style=for-the-badge&labelColor=0d1311">
-<img alt="Цена: бесплатно" src="https://img.shields.io/badge/%D1%86%D0%B5%D0%BD%D0%B0-0%20%E2%82%BD%20%D0%BD%D0%B0%D0%B2%D1%81%D0%B5%D0%B3%D0%B4%D0%B0-3ddc97?style=for-the-badge&labelColor=0d1311">
+<a href="https://github.com/Startupingarage/unsub-tv-releases/releases"><img alt="Свежая версия, включая альфа-выпуски" src="https://img.shields.io/github/v/release/Startupingarage/unsub-tv-releases?include_prereleases&sort=date&style=for-the-badge&label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&color=92baff&labelColor=131d32"></a>
+<a href="https://github.com/Startupingarage/unsub-tv-releases/releases"><img alt="Скачивания" src="https://img.shields.io/github/downloads/Startupingarage/unsub-tv-releases/total?style=for-the-badge&label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F&color=adc8f6&labelColor=131d32"></a>
+<img alt="Android TV 8.0+" src="https://img.shields.io/badge/Android%20TV-8.0%2B-a6a8f4?style=for-the-badge&labelColor=131d32">
+<img alt="Цена: бесплатно" src="https://img.shields.io/badge/%D1%86%D0%B5%D0%BD%D0%B0-0%20%E2%82%BD%20%D0%BD%D0%B0%D0%B2%D1%81%D0%B5%D0%B3%D0%B4%D0%B0-a2ceff?style=for-the-badge&labelColor=131d32">
 </p>
 
 <br><br>
@@ -33,7 +33,7 @@
 
 <br>
 
-<img alt="Unsub TV на телевизоре: главная, фильм в фокусе, действия с фильмом, мои списки, результаты голосового поиска, нижние ряды" src=".github/readme/tour-ru.svg" width="100%">
+<img alt="Unsub TV на телевизоре: главная, фильм в фокусе, карточка фильма, мои списки, результаты голосового поиска, нижние ряды" src=".github/readme/tour-ru.svg" width="100%">
 
 </div>
 
@@ -165,7 +165,7 @@
     <td width="33%" valign="top">
       <img src=".github/readme/shots/ru/voice-results.jpg" alt="Результаты голосового поиска">
       <h3>🎙️ Просто скажи</h3>
-      Жми микрофон на пульте и назови фильм. С ключом Groq можно искать и по описанию, например <i>«старая фантастика»</i>, <i>«комедия на вечер»</i>.
+      Нажми микрофон и назови фильм. С ключом Groq можно искать по описанию. Попробуй сказать <i>«старая фантастика»</i>.
     </td>
     <td width="33%" valign="top">
       <img src=".github/readme/shots/ru/lists.jpg" alt="Мои списки">
@@ -209,8 +209,8 @@
 При смене цифр по рельефу расходятся волны света. Открой **Настройки → Экран и звук → Цвет оформления** и выбери одну из десяти палитр. Чтобы увидеть ее сразу, открой **Предпросмотр заставки**.
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset=".github/readme/3312/moonlight.png">
-  <img src=".github/readme/anim/screensaver.webp" width="100%" alt="Стеклянные часы и световые волны на рельефе заставки">
+  <source media="(prefers-reduced-motion: reduce)" srcset=".github/readme/shots/ru/screensaver.jpg">
+  <img src=".github/readme/anim/screensaver-ru.webp" width="100%" alt="Стеклянные часы и световые волны на рельефе заставки">
 </picture>
 
 **Эффекты стекла** и **Качество заставки** настраиваются отдельно. Начни с **Авто**. На слабой приставке попробуй **Легкие**, на более мощной — **Полные** или **Ультра**. Для преломления стекла на «Ультре» нужны Android 13 или новее и аппаратная отрисовка. Вместо рельефа можно выбрать фотографии.
@@ -335,7 +335,7 @@ Unsub TV бесплатный и таким останется. Если он с
 
 Unsub TV распространяется по закрытой лицензии. Все права защищены. Сторонние компоненты сохраняют свои лицензии.
 
-В анимированном туре использованы демонстрационные данные и кадры с Wikimedia Commons от Kevin M. Gill, Jakub Hałun (CC BY 4.0), Michal Klajban, Giles Laurent, Gerda Arendt (CC BY-SA 4.0), Sonse (CC BY 2.0), NASA (общественное достояние). Постеры фильмов в туре — общественное достояние.
+Экраны тура и заставка сняты на эмуляторе Android TV в тестовой сборке Unsub TV 3.3.16 с демонстрационными данными. Фотографии с Wikimedia Commons предоставили Kevin M. Gill, Jakub Hałun (CC BY 4.0), Michal Klajban, Giles Laurent, Gerda Arendt (CC BY-SA 4.0), Sonse (CC BY 2.0), NASA (общественное достояние). Постеры фильмов в туре — общественное достояние.
 
 Фон заставки основан на компоненте Topography из [React Bits](https://github.com/DavidHDev/react-bits) David Haz (MIT + Commons Clause, [лицензия](https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md)).
 
