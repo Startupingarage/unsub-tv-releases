@@ -45,7 +45,7 @@
 
 Both installers include the TV app, Fixer TV and Unsub YouTube. Use an Android TV or Google TV device running Android 8.0 or later. Companion requires an Android phone running Android 8.0 or later. Your TV firmware determines whether you can change the default home screen.
 
-**[3.3.13 alpha](https://github.com/Startupingarage/unsub-tv-releases/releases/tag/v3.3.13)** · Companion 0.2.77 and Setup 1.1.79 offer OpenTikTok on Android TV 11+ and open Google Play for Instagram TV. The TV update bell does not install these apps. New Amnezia profiles route detected TikTok, Instagram, YouTube and Unsub TV apps through the VPN. Fixer TV connects directly. If TikTok is missing from an existing profile, add it to the VPN list, reconnect and check again. The feed may require sign-in.
+**[3.3.13 alpha](https://github.com/Startupingarage/unsub-tv-releases/releases/tag/v3.3.13)** · Update Unsub TV via the bell and open **All apps → TikTok**. Built-in playback uses the Unsub TV VPN route. If Amnezia already includes Unsub TV, keep your current profile. Network debugging and Android System WebView are required. The site may ask you to sign in or enter a date of birth to continue. Companion 0.2.77 and Setup 1.1.79 also offer a separate OpenTikTok app on Android TV 11+ and open Google Play for Instagram TV. New profiles route installed TikTok, Instagram, YouTube and Unsub TV apps through Amnezia. Fixer TV connects directly.
 
 ### Companion 0.2.76 on Android
 

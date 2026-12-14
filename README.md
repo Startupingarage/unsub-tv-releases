@@ -45,7 +45,7 @@
 
 Оба мастера включают приложение для ТВ, Решалу ТВ и Unsub YouTube. Для телевизора или приставки нужен Android TV или Google TV с Android 8.0 и новее, для Companion — телефон с Android 8.0 и новее. Возможность назначить главный экран зависит от прошивки.
 
-**[Альфа 3.3.13](https://github.com/Startupingarage/unsub-tv-releases/releases/tag/v3.3.13)** · В Companion 0.2.77 и Setup 1.1.79 можно установить OpenTikTok на Android TV 11+ и открыть страницу Instagram TV в Google Play. Колокольчик на ТВ сам эти приложения не ставит. Новый профиль Amnezia включает обнаруженные TikTok, Instagram, YouTube и Unsub TV. Решала ТВ идет напрямую. Если в действующем профиле TikTok отсутствует, добавьте его в список «Через VPN», переподключитесь и повторите проверку. Для просмотра ленты может потребоваться вход.
+**[Альфа 3.3.13](https://github.com/Startupingarage/unsub-tv-releases/releases/tag/v3.3.13)** · Обновите Unsub TV через колокольчик и выберите **Все приложения → TikTok**. Встроенный просмотр использует VPN самого Unsub TV. Если приложение уже идет через Amnezia, менять профиль не нужно. Нужны сетевая отладка и Android System WebView. Для следующих роликов сайт может запросить вход или дату рождения. Companion 0.2.77 и Setup 1.1.79 также предлагают отдельный OpenTikTok для Android TV 11+ и открывают страницу Instagram TV в Google Play. Новый профиль направляет установленные TikTok, Instagram, YouTube и Unsub TV через Amnezia. Решала ТВ идет напрямую.
 
 ### Companion 0.2.76 на Android
 
