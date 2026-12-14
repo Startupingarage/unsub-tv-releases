@@ -2,30 +2,20 @@
 
 <a href="https://github.com/Startupingarage/unsub-tv-releases/releases/latest">
   <picture>
-    <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset=".github/readme/studio/hero-en-mobile-still.svg">
-    <source media="(prefers-reduced-motion: reduce)" srcset=".github/readme/studio/hero-en-still.svg">
-    <source media="(max-width: 640px)" srcset=".github/readme/studio/hero-en-mobile.svg">
-    <img src=".github/readme/studio/hero-en.svg" alt="Unsub TV · Home, search, watchlists and a glass clock on Android TV and Google TV" width="100%">
+    <source media="(prefers-reduced-motion: reduce)" srcset=".github/readme/studio/glass-still.svg">
+    <img src=".github/readme/studio/glass.svg" alt="Unsub TV" width="100%">
   </picture>
 </a>
 
-[Русский](README.md) · **English** · **Free** · Android 8+
+**Films, YouTube and your apps**<br>A home screen for Android TV and Google TV
 
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/latest"><img src="https://img.shields.io/github/v/release/Startupingarage/unsub-tv-releases?sort=date&amp;style=flat-square&amp;label=Stable&amp;labelColor=202642&amp;color=bed4ff" alt="Latest stable release"></a> <a href="https://github.com/Startupingarage/unsub-tv-releases/releases"><img src="https://img.shields.io/github/v/release/Startupingarage/unsub-tv-releases?include_prereleases&amp;sort=date&amp;style=flat-square&amp;label=Preview&amp;labelColor=202642&amp;color=d1bcff" alt="Newest release, including alpha builds"></a> <a href="https://github.com/Startupingarage/unsub-tv-releases/releases"><img src="https://img.shields.io/github/downloads/Startupingarage/unsub-tv-releases/total?style=flat-square&amp;label=Downloads&amp;labelColor=202642&amp;color=9fcaff" alt="Total asset downloads"></a>
-
-[**Download stable**][stable] · [**All releases and alphas**][all]
-
-<a href="#android"><img src=".github/readme/studio/android.svg" alt="Install from an Android phone" width="31%"></a> <a href="#windows"><img src=".github/readme/studio/windows.svg" alt="Install from a Windows PC" width="31%"></a> <a href="#tv-apk"><img src=".github/readme/studio/tv.svg" alt="Install directly on your TV" width="31%"></a>
-
-[Setup](#setup) · [Remote](#remote) · [Screensaver](#screensaver) · [Help](#help)
+[**Download**][stable] · [Alpha][all] · [Setup](#setup) · [Русский](README.md)
 
 </div>
 
-## Tour
-
-Press <kbd>Home</kbd> to bring up films, YouTube recommendations and your favourite apps. **Unsub TV** remembers where you stopped and keeps titles you saved for later in My lists. You can [bring back the original Home screen](#help) at any time.
-
 ![A film in focus on the Unsub TV home screen](.github/readme/shots/en/home-movie.jpg)
+
+[Remote](#remote) · [Screensaver](#screensaver) · [Help](#help) · [Privacy](#privacy)
 
 **Already using Unsub TV?** On your TV, open the **bell → Check** and confirm the update. Your lists and settings stay in place. Find the release history under **Settings → System → About → What’s new**.
 

@@ -2,33 +2,23 @@
 
 <a href="https://github.com/Startupingarage/unsub-tv-releases/releases/latest">
   <picture>
-    <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset=".github/readme/studio/hero-ru-mobile-still.svg">
-    <source media="(prefers-reduced-motion: reduce)" srcset=".github/readme/studio/hero-ru-still.svg">
-    <source media="(max-width: 640px)" srcset=".github/readme/studio/hero-ru-mobile.svg">
-    <img src=".github/readme/studio/hero-ru.svg" alt="Unsub TV · Главный экран, поиск, списки и стеклянные часы на Android TV и Google TV" width="100%">
+    <source media="(prefers-reduced-motion: reduce)" srcset=".github/readme/studio/glass-still.svg">
+    <img src=".github/readme/studio/glass.svg" alt="Unsub TV" width="100%">
   </picture>
 </a>
 
-**Русский** · [English](README.en.md) · **Бесплатно** · Android 8+
+**Фильмы, YouTube и приложения**<br>Главный экран для Android TV и Google TV
 
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/latest"><img src="https://img.shields.io/github/v/release/Startupingarage/unsub-tv-releases?sort=date&amp;style=flat-square&amp;label=%D0%A0%D0%B5%D0%BB%D0%B8%D0%B7&amp;labelColor=202642&amp;color=bed4ff" alt="Последняя стабильная версия"></a> <a href="https://github.com/Startupingarage/unsub-tv-releases/releases"><img src="https://img.shields.io/github/v/release/Startupingarage/unsub-tv-releases?include_prereleases&amp;sort=date&amp;style=flat-square&amp;label=%D0%9F%D1%80%D0%B5%D0%B2%D1%8C%D1%8E&amp;labelColor=202642&amp;color=d1bcff" alt="Свежий выпуск, включая альфы"></a> <a href="https://github.com/Startupingarage/unsub-tv-releases/releases"><img src="https://img.shields.io/github/downloads/Startupingarage/unsub-tv-releases/total?style=flat-square&amp;label=%D0%97%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B8&amp;labelColor=202642&amp;color=9fcaff" alt="Всего загрузок файлов"></a>
-
-[**Скачать стабильную**][stable] · [**Альфа-версии**][all]
-
-<a href="#android"><img src=".github/readme/studio/android.svg" alt="Установка с телефона Android" width="31%"></a> <a href="#windows"><img src=".github/readme/studio/windows.svg" alt="Установка с компьютера Windows" width="31%"></a> <a href="#tv-apk"><img src=".github/readme/studio/tv.svg" alt="Вручную на телевизоре" width="31%"></a>
-
-[Установка](#установка) · [Пульт](#пульт) · [Заставка](#заставка) · [Помощь](#помощь)
+[**Скачать**][stable] · [Альфа][all] · [Установка](#установка) · [English](README.en.md)
 
 </div>
-
-## Обзор
-
-Нажмите <kbd>Домой</kbd> на пульте. На одном экране появятся фильмы, рекомендации YouTube и ваши приложения. **Unsub TV** запоминает, где вы остановились, и собирает отложенное в «Моих списках». Если захотите вернуться к привычному экрану, [выберите штатный режим](#помощь).
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset=".github/readme/shots/ru/home-movie.jpg">
   <img src=".github/readme/anim/home-ru.webp" width="100%" alt="Главный экран в движении. Выбор рекомендации и открытие карточки фильма">
 </picture>
+
+[Пульт](#пульт) · [Заставка](#заставка) · [Помощь](#помощь) · [Приватность](#приватность)
 
 **Обновление с пульта.** Откройте на телевизоре **колокольчик → Проверить** и подтвердите установку. Списки и настройки сохранятся. История изменений доступна в **Настройки → Система → О программе → Что нового**.
 
