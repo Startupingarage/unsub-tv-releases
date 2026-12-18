@@ -20,16 +20,16 @@
 <br>
 
 <p align="center">
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.3.19/UnsubTV-Companion-0.2.83.apk"><img alt="Скачать для телефона Android" src=".github/readme/btn-android-ru.svg" height="56"></a>&nbsp;
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.3.19/UnsubTV-Setup-1.1.85.zip"><img alt="Скачать для ПК с Windows" src=".github/readme/btn-windows-ru.svg" height="56"></a>&nbsp;
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.3.19/UnsubTV-3.3.19-199.apk"><img alt="Скачать TV APK" src=".github/readme/btn-tv-ru.svg" height="56"></a>
+<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.0/UnsubTV-Companion-0.2.84.apk"><img alt="Скачать для телефона Android" src=".github/readme/btn-android-ru.svg" height="56"></a>&nbsp;
+<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.0/UnsubTV-Setup-1.1.86.zip"><img alt="Скачать для ПК с Windows" src=".github/readme/btn-windows-ru.svg" height="56"></a>&nbsp;
+<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.0/UnsubTV-3.4.0-200.apk"><img alt="Скачать TV APK" src=".github/readme/btn-tv-ru.svg" height="56"></a>
 </p>
 
-<sub><a href="https://github.com/Startupingarage/unsub-tv-releases/releases/tag/v3.3.19"><b>3.3.19 · альфа</b></a> &nbsp;·&nbsp; <a href="https://github.com/Startupingarage/unsub-tv-releases/releases/latest">Стабильный выпуск</a> &nbsp;·&nbsp; <a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.3.19/SHA256SUMS.txt">SHA256SUMS</a></sub>
+<sub><a href="https://github.com/Startupingarage/unsub-tv-releases/releases/tag/v3.4.0"><b>3.4.0 · альфа</b></a> &nbsp;·&nbsp; <a href="https://github.com/Startupingarage/unsub-tv-releases/releases/latest">Стабильный выпуск</a> &nbsp;·&nbsp; <a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.0/SHA256SUMS.txt">SHA256SUMS</a></sub>
 
 <br><br>
 
-[**🚀 Быстрый старт**](#быстрый-старт) &nbsp;·&nbsp; [**✨ Новое в 3.3.19**](#нового-в-33183319) &nbsp;·&nbsp; [**Возможности**](#возможности) &nbsp;·&nbsp; [**Пульт**](#пульт) &nbsp;·&nbsp; [**HDMI Bridge**](#hdmi-и-unsub-tv-bridge) &nbsp;·&nbsp; [**Как устроено**](#как-устроено) &nbsp;·&nbsp; [**Вопросы**](#вопросы) &nbsp;·&nbsp; [**Приватность**](#приватность)
+[**🚀 Быстрый старт**](#быстрый-старт) &nbsp;·&nbsp; [**✨ Новое в 3.4.0**](#новое-в-340) &nbsp;·&nbsp; [**Возможности**](#возможности) &nbsp;·&nbsp; [**Пульт**](#пульт) &nbsp;·&nbsp; [**HDMI Bridge**](#hdmi-и-unsub-tv-bridge) &nbsp;·&nbsp; [**Как устроено**](#как-устроено) &nbsp;·&nbsp; [**Вопросы**](#вопросы) &nbsp;·&nbsp; [**Приватность**](#приватность)
 
 <br>
 
@@ -39,19 +39,15 @@
 
 <img src=".github/readme/divider.svg" width="100%" alt="">
 
-## Новое в 3.3.18–3.3.19
+## Новое в 3.4.0
 
-> [!NOTE]
-> В альфе **3.3.19** голосовой поиск, полки YouTube и стеклянный интерфейс доведены до единого сценария прямо с дивана — без перепечатывания запросов и лишних нажатий.
+**Что изменилось на главном экране**
 
-| Что появилось | Как это помогает |
-| :--- | :--- |
-| 🎙️ **Окно выбора перед голосом** | По нажатию микрофона открывается крупное стеклянное окно **«Где будем искать?»** — выбираешь **Фильмы и сериалы** или **YouTube**, и только потом звучит «Говорите». |
-| ⏱️ **Пауза 3,5 с и быстрый повтор** | Можно задуматься посреди фразы: ожидание паузы увеличено до **3,5 секунд**. Повторное нажатие микрофона внутри поиска сразу начинает диктовку без повторного выбора источника. |
-| ▶️ **YouTube в «Продолжить» и «На потом»** | Ролики YouTube сохраняются в твои полки наравне с фильмами — с бейджем длительности, меню по удержанию <kbd>OK</kbd> (*Смотреть*, *На потом*, *Похожие*, *Другой плеер*). |
-| 🎚️ **Тумблер «Все · Фильмы · YouTube»** | Общий стеклянный переключатель сверху на вкладках «Продолжить» / «На потом», на нижних полках главной и в разделе «Мои списки». |
-| ✨ **Мягкий блик и темный рельеф** | У **HDMI**, **HD**, **Настроек** и табов резкая верхняя линия заменена мягким стеклянным свечением; фон в темной теме контрастный, а цвет постера уходит в линии рельефа и перелив рамки фокуса. |
-| 🔌 **HDMI Switcher и Unsub TV Bridge** | Поиск CEC-устройств, ожидание включения консоли и беспроводной **Bridge APK / EXE** по TLS для переключения HDMI-входов на ТВ без CEC и запуска игр с ПК. |
+- **Меньше перерисовок.** Когда приходит обложка, обновляется нужная карточка. Исправили случай, когда открытый фильм оставался без постера при одновременном обновлении каталога.
+- **Эффекты на приставках с 2 ГБ.** В режиме «Авто» стекло может использовать заранее подготовленное размытие. При обновлении сохраняются ваш выбор эффектов и отдельная настройка качества заставки. Справа в строке «Эффекты стекла» виден выбранный вариант, под названием — действующий режим. Рамка перестает пульсировать, когда вы не листаете полку.
+- **Фокус и фильтры.** У верхнего ряда появилось место для свечения. Если после фильтрации полка пуста, под заголовком остается подсказка. В «Моих списках» фильтр больше не перекрывает описание.
+- **Метки на обложках.** Источник виден и на узкой карточке. Если сервис передал длительность и позицию просмотра, они сохраняются при перезапуске. Закладки YouTube запоминают длительность и отметку LIVE.
+- **Стекло и HDMI.** Вкладки и фильтры получили одинаковые отступы. Блик на кнопках стал мягче, а подсказки пульта HDMI следуют языку приложения.
 
 <img src=".github/readme/divider.svg" width="100%" alt="">
 
@@ -64,9 +60,9 @@
 
 | Устройство | Файл в Releases | Что это |
 | :-- | :-- | :-- |
-| 📱 **Телефон Android** | [Companion APK 0.2.83][android] | **Основной способ.** Ставит Unsub TV на телевизор, обновляет его и работает как пульт. |
-| 💻 **Компьютер с Windows** | [Setup ZIP 1.1.85][windows] | Устанавливает и обновляет приложения с ПК. |
-| 📺 **Сам телевизор** | [TV APK 3.3.19][tv] | Только Unsub TV для ручной установки или обновления (в Companion и Setup уже встроен). |
+| 📱 **Телефон Android** | [Companion APK 0.2.84][android] | **Основной способ.** Ставит Unsub TV на телевизор, обновляет его и работает как пульт. |
+| 💻 **Компьютер с Windows** | [Setup ZIP 1.1.86][windows] | Устанавливает и обновляет приложения с ПК. |
+| 📺 **Сам телевизор** | [TV APK 3.4.0][tv] | Только Unsub TV для ручной установки или обновления (в Companion и Setup уже встроен). |
 | 🔌 **HDMI Bridge (опция)** | [Bridge APK][bridge_apk] · [Bridge EXE][bridge_exe] | Программное переключение HDMI-входов на ТВ (Android TV / YaOS) по Wi-Fi и связка с ПК для игр. |
 | 🔐 **Проверка файлов** | [SHA256SUMS.txt][checksums] | Сверь SHA-256 скачанного файла перед установкой. |
 
@@ -373,12 +369,12 @@ Unsub TV распространяется по закрытой лицензии
 <sub>Сделано для вечеров на диване · <a href="#readme">наверх ↑</a></sub>
 </div>
 
-[release]: https://github.com/Startupingarage/unsub-tv-releases/releases/tag/v3.3.19
-[android]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.3.19/UnsubTV-Companion-0.2.83.apk
-[windows]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.3.19/UnsubTV-Setup-1.1.85.zip
-[tv]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.3.19/UnsubTV-3.3.19-199.apk
-[bridge_apk]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.3.19/Unsub-TV-Bridge.apk
-[bridge_exe]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.3.19/Unsub-TV-Bridge.exe
-[checksums]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.3.19/SHA256SUMS.txt
+[release]: https://github.com/Startupingarage/unsub-tv-releases/releases/tag/v3.4.0
+[android]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.0/UnsubTV-Companion-0.2.84.apk
+[windows]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.0/UnsubTV-Setup-1.1.86.zip
+[tv]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.0/UnsubTV-3.4.0-200.apk
+[bridge_apk]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.0/Unsub-TV-Bridge.apk
+[bridge_exe]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.0/Unsub-TV-Bridge.exe
+[checksums]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.0/SHA256SUMS.txt
 [stable]: https://github.com/Startupingarage/unsub-tv-releases/releases/latest
 [sums]: https://github.com/Startupingarage/unsub-tv-releases/releases/latest/download/SHA256SUMS.txt
