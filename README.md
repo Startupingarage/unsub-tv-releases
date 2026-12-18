@@ -25,7 +25,7 @@
 <a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.3.19/UnsubTV-3.3.19-199.apk"><img alt="Скачать TV APK" src=".github/readme/btn-tv-ru.svg" height="56"></a>
 </p>
 
-<sub><a href="https://github.com/Startupingarage/unsub-tv-releases/releases/tag/v3.3.19"><b>3.3.19 · альфа (сборка 199)</b></a> &nbsp;·&nbsp; <a href="https://github.com/Startupingarage/unsub-tv-releases/releases/latest">Стабильный выпуск</a> &nbsp;·&nbsp; <a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.3.19/SHA256SUMS.txt">SHA256SUMS</a></sub>
+<sub><a href="https://github.com/Startupingarage/unsub-tv-releases/releases/tag/v3.3.19"><b>3.3.19 · альфа</b></a> &nbsp;·&nbsp; <a href="https://github.com/Startupingarage/unsub-tv-releases/releases/latest">Стабильный выпуск</a> &nbsp;·&nbsp; <a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.3.19/SHA256SUMS.txt">SHA256SUMS</a></sub>
 
 <br><br>
 
