@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 <a href="#readme">
   <picture>
@@ -20,16 +20,16 @@
 <br>
 
 <p align="center">
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.3/UnsubTV-Companion-0.2.87.apk"><img alt="Скачать для телефона Android" src=".github/readme/btn-android-ru.svg" height="56"></a>&nbsp;
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.3/UnsubTV-Setup-1.1.89.zip"><img alt="Скачать для ПК с Windows" src=".github/readme/btn-windows-ru.svg" height="56"></a>&nbsp;
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.3/UnsubTV-3.4.3-203.apk"><img alt="Скачать TV APK" src=".github/readme/btn-tv-ru.svg" height="56"></a>
+<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.4/UnsubTV-Companion-0.2.88.apk"><img alt="Скачать для телефона Android" src=".github/readme/btn-android-ru.svg" height="56"></a>&nbsp;
+<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.4/UnsubTV-Setup-1.1.90.zip"><img alt="Скачать для ПК с Windows" src=".github/readme/btn-windows-ru.svg" height="56"></a>&nbsp;
+<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.4/UnsubTV-3.4.4-204.apk"><img alt="Скачать TV APK" src=".github/readme/btn-tv-ru.svg" height="56"></a>
 </p>
 
-<sub><a href="https://github.com/Startupingarage/unsub-tv-releases/releases/tag/v3.4.3"><b>3.4.3 · альфа</b></a> &nbsp;·&nbsp; <a href="https://github.com/Startupingarage/unsub-tv-releases/releases/latest">Стабильный выпуск</a> &nbsp;·&nbsp; <a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.3/SHA256SUMS.txt">SHA256SUMS</a></sub>
+<sub><a href="https://github.com/Startupingarage/unsub-tv-releases/releases/tag/v3.4.4"><b>3.4.4 · альфа</b></a> &nbsp;·&nbsp; <a href="https://github.com/Startupingarage/unsub-tv-releases/releases/latest">Стабильный выпуск</a> &nbsp;·&nbsp; <a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.4/SHA256SUMS.txt">SHA256SUMS</a></sub>
 
 <br><br>
 
-[**🚀 Быстрый старт**](#быстрый-старт) &nbsp;·&nbsp; [**✨ Новое в 3.4.3**](#новое-в-343) &nbsp;·&nbsp; [**Возможности**](#возможности) &nbsp;·&nbsp; [**Пульт**](#пульт) &nbsp;·&nbsp; [**HDMI Bridge**](#hdmi-и-unsub-tv-bridge) &nbsp;·&nbsp; [**Как устроено**](#как-устроено) &nbsp;·&nbsp; [**Вопросы**](#вопросы) &nbsp;·&nbsp; [**Приватность**](#приватность)
+[**🚀 Быстрый старт**](#быстрый-старт) &nbsp;·&nbsp; [**✨ Новое в 3.4.4**](#новое-в-344) &nbsp;·&nbsp; [**Возможности**](#возможности) &nbsp;·&nbsp; [**Пульт**](#пульт) &nbsp;·&nbsp; [**HDMI Bridge**](#hdmi-и-unsub-tv-bridge) &nbsp;·&nbsp; [**Как устроено**](#как-устроено) &nbsp;·&nbsp; [**Вопросы**](#вопросы) &nbsp;·&nbsp; [**Приватность**](#приватность)
 
 <br>
 
@@ -39,15 +39,12 @@
 
 <img src=".github/readme/divider.svg" width="100%" alt="">
 
-## Новое в 3.4.3
+## Новое в 3.4.4
 
-Откройте **колокольчик → Проверить** и выберите **3.4.3** (плавно ставится прямо поверх 3.4.2). [Посмотреть изменения в картинках][release].
+Откройте **колокольчик → Проверить** и выберите **3.4.4**. [Посмотреть перерисованные иллюстрации][release].
 
-- **Сторис-карусель «Что нового».** Узкое диалоговое окно `820×448` заменено полноэкранной стеклянной каруселью с выглядывающими соседними карточками по бокам.
-- **Крупная витрина без двойных полей.** Иллюстрации перенесены во внутреннюю стеклянную рамку и занимают основную площадь карточки.
-- **Листание с пульта ТВ.** При открытии фокус сразу стоит на активной карточке: `← / →` листают слайды, `↓` переводит на кнопку «Понятно», `OK` ведёт дальше.
-- **Акцентная подсветка и живое стекло UI Kit.** Фокусная карточка подсвечивается выбранным цветом акцента и размывает фон через `GlassOverlay` на «Ультра».
-- **Всё из 3.4.2 включено:** иконка фильмов и Лайм в голосовом поиске, раздельные стеклянные панели полок, навигация пустых списков и кеш фильтров на «Ультра».
+- **Фирменный объёмный стиль слайдов.** Иллюстрации «Что нового» (`344-*` и `343-*`) перерисованы с наклонной стеклянной рамкой, мягким внешним свечением, живыми сценами превью и глянцевыми круглыми бейджами.
+- **Сторис-карусель «Что нового» (3.4.3–3.4.4).** Полноэкранный обзор с боковыми превью и мгновенным управлением с пульта (`← / →` слайды, `↓` «Понятно», `OK` вперёд).
 
 <img src=".github/readme/divider.svg" width="100%" alt="">
 
@@ -60,9 +57,9 @@
 
 | Устройство | Файл в Releases | Что это |
 | :-- | :-- | :-- |
-| 📱 **Телефон Android** | [Companion APK 0.2.87][android] | **Основной способ.** Ставит Unsub TV на телевизор, обновляет его и работает как пульт. |
-| 💻 **Компьютер с Windows** | [Setup ZIP 1.1.89][windows] | Устанавливает и обновляет приложения с ПК. |
-| 📺 **Сам телевизор** | [TV APK 3.4.3][tv] | Только Unsub TV для ручной установки или обновления (в Companion и Setup уже встроен). |
+| 📱 **Телефон Android** | [Companion APK 0.2.88][android] | **Основной способ.** Ставит Unsub TV на телевизор, обновляет его и работает как пульт. |
+| 💻 **Компьютер с Windows** | [Setup ZIP 1.1.90][windows] | Устанавливает и обновляет приложения с ПК. |
+| 📺 **Сам телевизор** | [TV APK 3.4.4][tv] | Только Unsub TV для ручной установки или обновления (в Companion и Setup уже встроен). |
 | 🔌 **HDMI Bridge (опция)** | [Bridge APK][bridge_apk] · [Bridge EXE][bridge_exe] | Программное переключение HDMI-входов на ТВ (Android TV / YaOS) по Wi-Fi и связка с ПК для игр. |
 | 🔐 **Проверка файлов** | [SHA256SUMS.txt][checksums] | Сверь SHA-256 скачанного файла перед установкой. |
 
@@ -369,12 +366,12 @@ Unsub TV распространяется по закрытой лицензии
 <sub>Сделано для вечеров на диване · <a href="#readme">наверх ↑</a></sub>
 </div>
 
-[release]: https://github.com/Startupingarage/unsub-tv-releases/releases/tag/v3.4.3
-[android]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.3/UnsubTV-Companion-0.2.87.apk
-[windows]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.3/UnsubTV-Setup-1.1.89.zip
-[tv]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.3/UnsubTV-3.4.3-203.apk
-[bridge_apk]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.3/Unsub-TV-Bridge.apk
-[bridge_exe]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.3/Unsub-TV-Bridge.exe
-[checksums]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.3/SHA256SUMS.txt
+[release]: https://github.com/Startupingarage/unsub-tv-releases/releases/tag/v3.4.4
+[android]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.4/UnsubTV-Companion-0.2.88.apk
+[windows]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.4/UnsubTV-Setup-1.1.90.zip
+[tv]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.4/UnsubTV-3.4.4-204.apk
+[bridge_apk]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.4/Unsub-TV-Bridge.apk
+[bridge_exe]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.4/Unsub-TV-Bridge.exe
+[checksums]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.4/SHA256SUMS.txt
 [stable]: https://github.com/Startupingarage/unsub-tv-releases/releases/latest
 [sums]: https://github.com/Startupingarage/unsub-tv-releases/releases/latest/download/SHA256SUMS.txt
