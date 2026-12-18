@@ -20,16 +20,16 @@
 <br>
 
 <p align="center">
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.1/UnsubTV-Companion-0.2.85.apk"><img alt="Скачать для телефона Android" src=".github/readme/btn-android-ru.svg" height="56"></a>&nbsp;
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.1/UnsubTV-Setup-1.1.87.zip"><img alt="Скачать для ПК с Windows" src=".github/readme/btn-windows-ru.svg" height="56"></a>&nbsp;
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.1/UnsubTV-3.4.1-201.apk"><img alt="Скачать TV APK" src=".github/readme/btn-tv-ru.svg" height="56"></a>
+<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.2/UnsubTV-Companion-0.2.86.apk"><img alt="Скачать для телефона Android" src=".github/readme/btn-android-ru.svg" height="56"></a>&nbsp;
+<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.2/UnsubTV-Setup-1.1.88.zip"><img alt="Скачать для ПК с Windows" src=".github/readme/btn-windows-ru.svg" height="56"></a>&nbsp;
+<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.2/UnsubTV-3.4.2-202.apk"><img alt="Скачать TV APK" src=".github/readme/btn-tv-ru.svg" height="56"></a>
 </p>
 
-<sub><a href="https://github.com/Startupingarage/unsub-tv-releases/releases/tag/v3.4.1"><b>3.4.1 · альфа</b></a> &nbsp;·&nbsp; <a href="https://github.com/Startupingarage/unsub-tv-releases/releases/latest">Стабильный выпуск</a> &nbsp;·&nbsp; <a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.1/SHA256SUMS.txt">SHA256SUMS</a></sub>
+<sub><a href="https://github.com/Startupingarage/unsub-tv-releases/releases/tag/v3.4.2"><b>3.4.2 · альфа</b></a> &nbsp;·&nbsp; <a href="https://github.com/Startupingarage/unsub-tv-releases/releases/latest">Стабильный выпуск</a> &nbsp;·&nbsp; <a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.2/SHA256SUMS.txt">SHA256SUMS</a></sub>
 
 <br><br>
 
-[**🚀 Быстрый старт**](#быстрый-старт) &nbsp;·&nbsp; [**✨ Новое в 3.4.1**](#новое-в-341) &nbsp;·&nbsp; [**Возможности**](#возможности) &nbsp;·&nbsp; [**Пульт**](#пульт) &nbsp;·&nbsp; [**HDMI Bridge**](#hdmi-и-unsub-tv-bridge) &nbsp;·&nbsp; [**Как устроено**](#как-устроено) &nbsp;·&nbsp; [**Вопросы**](#вопросы) &nbsp;·&nbsp; [**Приватность**](#приватность)
+[**🚀 Быстрый старт**](#быстрый-старт) &nbsp;·&nbsp; [**✨ Новое в 3.4.2**](#новое-в-342) &nbsp;·&nbsp; [**Возможности**](#возможности) &nbsp;·&nbsp; [**Пульт**](#пульт) &nbsp;·&nbsp; [**HDMI Bridge**](#hdmi-и-unsub-tv-bridge) &nbsp;·&nbsp; [**Как устроено**](#как-устроено) &nbsp;·&nbsp; [**Вопросы**](#вопросы) &nbsp;·&nbsp; [**Приватность**](#приватность)
 
 <br>
 
@@ -39,14 +39,15 @@
 
 <img src=".github/readme/divider.svg" width="100%" alt="">
 
-## Новое в 3.4.1
+## Новое в 3.4.2
 
-Откройте **колокольчик → Проверить** и подтвердите установку. Для перехода на 3.4.1 уже доступен уменьшенный APK. Его скачивает установленная версия. Три потока, докачка и новый лимит времени заработают при следующем обновлении.
+Откройте **колокольчик → Проверить** и выберите **3.4.2**. [Посмотреть все шесть изменений в картинках][release].
 
-- **Обновление стало меньше.** Размер APK для ТВ сократился с 9,17 до 6,99 МБ. Убрали четыре неиспользуемых фона. Стекло, рельеф, настройка «Ультра» и иллюстрации прошлых выпусков сохранены.
-- **Загрузка в три потока.** Unsub TV запрашивает три части файла одновременно. Если сервер не поддерживает такие запросы, приложение скачивает APK одним потоком.
-- **Докачка после обрыва.** При обрыве связи приложение делает до двух повторных запросов с места остановки. Готовые части сохраняются в рамках текущей попытки. Перед установкой проверяются размер файла, SHA-256 и подпись.
-- **Прогресс и время ожидания.** Колокольчик показывает процент загрузки. Лимит загрузки по частям увеличен с двух до восьми минут. Если время истекло, приложение отдельно сообщает об этом и предлагает повторить проверку.
+- **Голосовой поиск.** Выберите хлопушку для поиска кино или кнопку YouTube для роликов. На «Ультра» обе карточки преломляют фон с первого открытия.
+- **Тема «Лайм».** Микрофон, курсор и отметки в меню получили тот же оттенок, что и волна на заставке. У голосового поиска и HDMI теперь такой же рельеф, как в настройках.
+- **Главный экран.** У рядов «Продолжить просмотр» и «Смотреть позже» свои стеклянные панели. Точка отмечает активный фильтр, рамка показывает фокус пульта. На «Ультра» при переключении фильтров стало меньше рывков.
+- **Мои списки.** Фильтры переехали под название. Из пустого списка можно перейти к поиску стрелкой вверх и вернуться стрелкой вниз.
+- **Обновления.** Если загрузка прервалась, колокольчик предупредит, когда к установке готова только предыдущая версия.
 
 <img src=".github/readme/divider.svg" width="100%" alt="">
 
@@ -59,9 +60,9 @@
 
 | Устройство | Файл в Releases | Что это |
 | :-- | :-- | :-- |
-| 📱 **Телефон Android** | [Companion APK 0.2.85][android] | **Основной способ.** Ставит Unsub TV на телевизор, обновляет его и работает как пульт. |
-| 💻 **Компьютер с Windows** | [Setup ZIP 1.1.87][windows] | Устанавливает и обновляет приложения с ПК. |
-| 📺 **Сам телевизор** | [TV APK 3.4.1][tv] | Только Unsub TV для ручной установки или обновления (в Companion и Setup уже встроен). |
+| 📱 **Телефон Android** | [Companion APK 0.2.86][android] | **Основной способ.** Ставит Unsub TV на телевизор, обновляет его и работает как пульт. |
+| 💻 **Компьютер с Windows** | [Setup ZIP 1.1.88][windows] | Устанавливает и обновляет приложения с ПК. |
+| 📺 **Сам телевизор** | [TV APK 3.4.2][tv] | Только Unsub TV для ручной установки или обновления (в Companion и Setup уже встроен). |
 | 🔌 **HDMI Bridge (опция)** | [Bridge APK][bridge_apk] · [Bridge EXE][bridge_exe] | Программное переключение HDMI-входов на ТВ (Android TV / YaOS) по Wi-Fi и связка с ПК для игр. |
 | 🔐 **Проверка файлов** | [SHA256SUMS.txt][checksums] | Сверь SHA-256 скачанного файла перед установкой. |
 
@@ -368,12 +369,12 @@ Unsub TV распространяется по закрытой лицензии
 <sub>Сделано для вечеров на диване · <a href="#readme">наверх ↑</a></sub>
 </div>
 
-[release]: https://github.com/Startupingarage/unsub-tv-releases/releases/tag/v3.4.1
-[android]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.1/UnsubTV-Companion-0.2.85.apk
-[windows]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.1/UnsubTV-Setup-1.1.87.zip
-[tv]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.1/UnsubTV-3.4.1-201.apk
-[bridge_apk]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.1/Unsub-TV-Bridge.apk
-[bridge_exe]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.1/Unsub-TV-Bridge.exe
-[checksums]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.1/SHA256SUMS.txt
+[release]: https://github.com/Startupingarage/unsub-tv-releases/releases/tag/v3.4.2
+[android]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.2/UnsubTV-Companion-0.2.86.apk
+[windows]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.2/UnsubTV-Setup-1.1.88.zip
+[tv]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.2/UnsubTV-3.4.2-202.apk
+[bridge_apk]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.2/Unsub-TV-Bridge.apk
+[bridge_exe]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.2/Unsub-TV-Bridge.exe
+[checksums]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.2/SHA256SUMS.txt
 [stable]: https://github.com/Startupingarage/unsub-tv-releases/releases/latest
 [sums]: https://github.com/Startupingarage/unsub-tv-releases/releases/latest/download/SHA256SUMS.txt
