@@ -30,6 +30,10 @@ def latest_bundle(releases):
         if not matches:
             return None  # The release event can arrive while files are uploading.
         links[key] = f"{BASE}/download/{tag}/{matches[0]}"
+    # Older releases predate Bridge. Update each link when the asset is present.
+    for key, name in (("bridge_apk", "Unsub-TV-Bridge.apk"), ("bridge_exe", "Unsub-TV-Bridge.exe")):
+        if name in assets:
+            links[key] = f"{BASE}/download/{tag}/{name}"
     return tag.removeprefix("v"), release["prerelease"], links
 
 
@@ -51,6 +55,8 @@ def render(text, lang, bundle):
     )
     replace_one(r'^(<sub><a href=")[^"]+"><b>[^<]+(</b></a>)',
                 f'{links["release"]}"><b>{version} · {channel}')
+    if '">SHA256SUMS</a>' in text:
+        replace_one(r'(<a href=")[^"]+/SHA256SUMS[.]txt(">SHA256SUMS</a>)', links["checksums"])
     return text
 
 

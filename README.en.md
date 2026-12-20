@@ -25,11 +25,11 @@
 <a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.6/UnsubTV-3.4.6-206.apk"><img alt="Download the TV APK" src=".github/readme/btn-tv-en.svg" height="56"></a>
 </p>
 
-<sub><a href="https://github.com/Startupingarage/unsub-tv-releases/releases/tag/v3.4.6"><b>3.4.6 · alpha</b></a> &nbsp;·&nbsp; <a href="https://github.com/Startupingarage/unsub-tv-releases/releases/latest">Stable release</a> &nbsp;·&nbsp; <a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.4/SHA256SUMS.txt">SHA256SUMS</a></sub>
+<sub><a href="https://github.com/Startupingarage/unsub-tv-releases/releases/tag/v3.4.6"><b>3.4.6 · alpha</b></a> &nbsp;·&nbsp; <a href="https://github.com/Startupingarage/unsub-tv-releases/releases/latest">Stable release</a> &nbsp;·&nbsp; <a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.6/SHA256SUMS.txt">SHA256SUMS</a></sub>
 
 <br><br>
 
-[**🚀 Quick start**](#quick-start) &nbsp;·&nbsp; [**✨ New in 3.4.4**](#new-in-344) &nbsp;·&nbsp; [**Features**](#features) &nbsp;·&nbsp; [**Remote**](#remote) &nbsp;·&nbsp; [**HDMI Bridge**](#hdmi--unsub-tv-bridge) &nbsp;·&nbsp; [**How it works**](#how-it-works) &nbsp;·&nbsp; [**FAQ**](#faq) &nbsp;·&nbsp; [**Privacy**](#privacy)
+[**🚀 Quick start**](#quick-start) &nbsp;·&nbsp; [**✨ What to try**](#what-to-try) &nbsp;·&nbsp; [**Features**](#features) &nbsp;·&nbsp; [**Remote**](#remote) &nbsp;·&nbsp; [**HDMI Bridge**](#hdmi--unsub-tv-bridge) &nbsp;·&nbsp; [**How it works**](#how-it-works) &nbsp;·&nbsp; [**FAQ**](#faq) &nbsp;·&nbsp; [**Privacy**](#privacy)
 
 <br>
 
@@ -39,12 +39,13 @@
 
 <img src=".github/readme/divider.svg" width="100%" alt="">
 
-## New in 3.4.4
+## What to try
 
-Open **Bell → Check** and select **3.4.4**. [See the upgraded artwork][release].
+To update, open **Bell → Check**. In What's New, press ↓ and select **Try it**. [See the latest changes and downloads][release].
 
-- **Signature layered glass artwork.** Rebuilt What's New scenes (`344-*` and `343-*`) in Unsub TV's angled 3D frosted style with glowing badges, terrain contours, and warm preview contrast.
-- **Story-deck What's New UI (3.4.3–3.4.4).** Full-screen carousel with peeking neighbors and couch-first D-pad control (`← / →` slides, `↓` Got it, `OK` forward).
+- **Clock waves.** In the clock demo, press ← or → to start a wave at either edge of the clock. Press OK to send a cascade from all digits. On Ultra, watch the contours bend inside the glass as the crest passes.
+- **Cover highlights.** In the frame demo, move between covers to see the glow pick up each cover's color. Back returns you to the same highlight.
+- **Adaptive detail.** Supported devices can render Home at up to 1440p and screensaver terrain at up to 1296p. Detail can drop temporarily under load while your chosen quality setting stays saved.
 
 <img src=".github/readme/divider.svg" width="100%" alt="">
 
@@ -57,9 +58,9 @@ Open **Bell → Check** and select **3.4.4**. [See the upgraded artwork][release
 
 | Device | File in Releases | What it is |
 | :-- | :-- | :-- |
-| 📱 **Android phone** | [Companion APK 0.2.88][android] | **Recommended.** Installs and updates Unsub TV over Wi-Fi ADB and acts as a remote. |
-| 💻 **Windows PC** | [Setup ZIP 1.1.90][windows] | Installs and updates TV apps from your PC. |
-| 📺 **The TV itself** | [TV APK 3.4.4][tv] | Just the TV app for manual installation or updates (bundled inside Companion and Setup). |
+| 📱 **Android phone** | [Companion APK][android] | **Recommended.** Installs and updates Unsub TV over Wi-Fi ADB and acts as a remote. |
+| 💻 **Windows PC** | [Setup ZIP][windows] | Installs and updates TV apps from your PC. |
+| 📺 **The TV itself** | [TV APK][tv] | Just the TV app for manual installation or updates (bundled inside Companion and Setup). |
 | 🔌 **HDMI Bridge (optional)** | [Bridge APK][bridge_apk] · [Bridge EXE][bridge_exe] | Wireless HDMI input switcher for Android TV / YaOS and Windows PC gaming handoff. |
 | 🔐 **File verification** | [SHA256SUMS.txt][checksums] | Verify the SHA-256 of your download before installing. |
 
@@ -340,8 +341,8 @@ The tour features the [Interstellar poster](https://www.impawards.com/2014/inter
 [android]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.6/UnsubTV-Companion-0.2.90.apk
 [windows]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.6/UnsubTV-Setup-1.1.92.zip
 [tv]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.6/UnsubTV-3.4.6-206.apk
-[bridge_apk]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.4/Unsub-TV-Bridge.apk
-[bridge_exe]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.4/Unsub-TV-Bridge.exe
+[bridge_apk]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.6/Unsub-TV-Bridge.apk
+[bridge_exe]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.6/Unsub-TV-Bridge.exe
 [checksums]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.6/SHA256SUMS.txt
 [stable]: https://github.com/Startupingarage/unsub-tv-releases/releases/latest
 [sums]: https://github.com/Startupingarage/unsub-tv-releases/releases/latest/download/SHA256SUMS.txt
