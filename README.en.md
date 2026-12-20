@@ -20,12 +20,12 @@
 <br>
 
 <p align="center">
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.7/UnsubTV-Companion-0.2.91.apk"><img alt="Download for Android phone" src=".github/readme/btn-android-en.svg" height="56"></a>&nbsp;
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.7/UnsubTV-Setup-1.1.93.zip"><img alt="Download for Windows PC" src=".github/readme/btn-windows-en.svg" height="56"></a>&nbsp;
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.7/UnsubTV-3.4.7-207.apk"><img alt="Download the TV APK" src=".github/readme/btn-tv-en.svg" height="56"></a>
+<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.8/UnsubTV-Companion-0.2.92.apk"><img alt="Download for Android phone" src=".github/readme/btn-android-en.svg" height="56"></a>&nbsp;
+<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.8/UnsubTV-Setup-1.1.94.zip"><img alt="Download for Windows PC" src=".github/readme/btn-windows-en.svg" height="56"></a>&nbsp;
+<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.8/UnsubTV-3.4.8-208.apk"><img alt="Download the TV APK" src=".github/readme/btn-tv-en.svg" height="56"></a>
 </p>
 
-<sub><a href="https://github.com/Startupingarage/unsub-tv-releases/releases/tag/v3.4.7"><b>3.4.7 · alpha</b></a> &nbsp;·&nbsp; <a href="https://github.com/Startupingarage/unsub-tv-releases/releases/latest">Stable release</a> &nbsp;·&nbsp; <a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.7/SHA256SUMS.txt">SHA256SUMS</a></sub>
+<sub><a href="https://github.com/Startupingarage/unsub-tv-releases/releases/tag/v3.4.8"><b>3.4.8 · alpha</b></a> &nbsp;·&nbsp; <a href="https://github.com/Startupingarage/unsub-tv-releases/releases/latest">Stable release</a> &nbsp;·&nbsp; <a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.8/SHA256SUMS.txt">SHA256SUMS</a></sub>
 
 <br><br>
 
@@ -337,12 +337,12 @@ The tour features the [Interstellar poster](https://www.impawards.com/2014/inter
 <sub>Made for evenings on the couch · <a href="#readme">back to top ↑</a></sub>
 </div>
 
-[release]: https://github.com/Startupingarage/unsub-tv-releases/releases/tag/v3.4.7
-[android]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.7/UnsubTV-Companion-0.2.91.apk
-[windows]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.7/UnsubTV-Setup-1.1.93.zip
-[tv]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.7/UnsubTV-3.4.7-207.apk
-[bridge_apk]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.7/Unsub-TV-Bridge.apk
-[bridge_exe]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.7/Unsub-TV-Bridge.exe
-[checksums]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.7/SHA256SUMS.txt
+[release]: https://github.com/Startupingarage/unsub-tv-releases/releases/tag/v3.4.8
+[android]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.8/UnsubTV-Companion-0.2.92.apk
+[windows]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.8/UnsubTV-Setup-1.1.94.zip
+[tv]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.8/UnsubTV-3.4.8-208.apk
+[bridge_apk]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.8/Unsub-TV-Bridge.apk
+[bridge_exe]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.8/Unsub-TV-Bridge.exe
+[checksums]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.8/SHA256SUMS.txt
 [stable]: https://github.com/Startupingarage/unsub-tv-releases/releases/latest
 [sums]: https://github.com/Startupingarage/unsub-tv-releases/releases/latest/download/SHA256SUMS.txt
