@@ -41,11 +41,11 @@
 
 ## What to try
 
-To update, open **Bell → Check**. In What's New, press ↓ and select **Try it**. [See the latest changes and downloads][release].
+To update, open **Bell → Check**. [See the latest changes and downloads][release].
 
-- **Clock waves.** In the clock demo, press ← or → to start a wave at either edge of the clock. Press OK to send a cascade from all digits. On Ultra, watch the contours bend inside the glass as the crest passes.
-- **Cover highlights.** In the frame demo, move between covers to see the glow pick up each cover's color. Back returns you to the same highlight.
-- **Adaptive detail.** Supported devices can render Home at up to 1440p and screensaver terrain at up to 1296p. Detail can drop temporarily under load while your chosen quality setting stays saved.
+- **Smooth motion or more detail.** Go to **Settings → Screen and sound → Screensaver quality**. Ultra · Smooth targets 48, 50 or 60 fps on compatible TVs. Keep Ultra for maximum terrain detail. An update preserves your choice.
+- **Clock waves.** On any of the first three cards in What's New, press ↓ and select **Try it**. Press ← or → to start a wave at either edge of the clock. OK sends a cascade. Press Back to return to the same card.
+- **Glass in motion.** Watch the crest bend as it moves beneath the digits. Under load, the screensaver reduces background detail first. Compatible devices can render the clock glass at up to 1296p and Home at up to 1440p.
 
 <img src=".github/readme/divider.svg" width="100%" alt="">
 
