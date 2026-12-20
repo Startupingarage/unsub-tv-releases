@@ -41,11 +41,11 @@
 
 ## What to try
 
-To update, open **Bell → Check**. [See the latest changes and downloads][release].
+Update via **Bell → Check → Install**. [See the latest changes and downloads][release].
 
-- **Smooth motion or more detail.** Go to **Settings → Screen and sound → Screensaver quality**. Ultra · Smooth targets 48, 50 or 60 fps on compatible TVs. Keep Ultra for maximum terrain detail. An update preserves your choice.
-- **Clock waves.** On any of the first three cards in What's New, press ↓ and select **Try it**. Press ← or → to start a wave at either edge of the clock. OK sends a cascade. Press Back to return to the same card.
-- **Glass in motion.** Watch the crest bend as it moves beneath the digits. Under load, the screensaver reduces background detail first. Compatible devices can render the clock glass at up to 1296p and Home at up to 1440p.
+- **Update window.** Open the bell again after installation. The background behind the text is blurred, and an outline in your theme color marks the selected action. Moving between buttons no longer plays a click in the app.
+- **Artwork.** Focus a film or video in your recommendations. Home accounts for the enlarged card and checks for a higher-resolution image.
+- **Scrolling on Ultra.** Hold an arrow on the remote to move along a row. On compatible devices, Home switches between 1296p and 1440p during pauses. Glass stays on.
 
 <img src=".github/readme/divider.svg" width="100%" alt="">
 
