@@ -20,12 +20,12 @@
 <br>
 
 <p align="center">
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.5/UnsubTV-Companion-0.2.89.apk"><img alt="Скачать для телефона Android" src=".github/readme/btn-android-ru.svg" height="56"></a>&nbsp;
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.5/UnsubTV-Setup-1.1.91.zip"><img alt="Скачать для ПК с Windows" src=".github/readme/btn-windows-ru.svg" height="56"></a>&nbsp;
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.5/UnsubTV-3.4.5-205.apk"><img alt="Скачать TV APK" src=".github/readme/btn-tv-ru.svg" height="56"></a>
+<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.6/UnsubTV-Companion-0.2.90.apk"><img alt="Скачать для телефона Android" src=".github/readme/btn-android-ru.svg" height="56"></a>&nbsp;
+<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.6/UnsubTV-Setup-1.1.92.zip"><img alt="Скачать для ПК с Windows" src=".github/readme/btn-windows-ru.svg" height="56"></a>&nbsp;
+<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.6/UnsubTV-3.4.6-206.apk"><img alt="Скачать TV APK" src=".github/readme/btn-tv-ru.svg" height="56"></a>
 </p>
 
-<sub><a href="https://github.com/Startupingarage/unsub-tv-releases/releases/tag/v3.4.5"><b>3.4.5 · альфа</b></a> &nbsp;·&nbsp; <a href="https://github.com/Startupingarage/unsub-tv-releases/releases/latest">Стабильный выпуск</a> &nbsp;·&nbsp; <a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.4/SHA256SUMS.txt">SHA256SUMS</a></sub>
+<sub><a href="https://github.com/Startupingarage/unsub-tv-releases/releases/tag/v3.4.6"><b>3.4.6 · альфа</b></a> &nbsp;·&nbsp; <a href="https://github.com/Startupingarage/unsub-tv-releases/releases/latest">Стабильный выпуск</a> &nbsp;·&nbsp; <a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.4/SHA256SUMS.txt">SHA256SUMS</a></sub>
 
 <br><br>
 
@@ -366,12 +366,12 @@ Unsub TV распространяется по закрытой лицензии
 <sub>Сделано для вечеров на диване · <a href="#readme">наверх ↑</a></sub>
 </div>
 
-[release]: https://github.com/Startupingarage/unsub-tv-releases/releases/tag/v3.4.5
-[android]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.5/UnsubTV-Companion-0.2.89.apk
-[windows]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.5/UnsubTV-Setup-1.1.91.zip
-[tv]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.5/UnsubTV-3.4.5-205.apk
+[release]: https://github.com/Startupingarage/unsub-tv-releases/releases/tag/v3.4.6
+[android]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.6/UnsubTV-Companion-0.2.90.apk
+[windows]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.6/UnsubTV-Setup-1.1.92.zip
+[tv]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.6/UnsubTV-3.4.6-206.apk
 [bridge_apk]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.4/Unsub-TV-Bridge.apk
 [bridge_exe]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.4/Unsub-TV-Bridge.exe
-[checksums]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.5/SHA256SUMS.txt
+[checksums]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.4.6/SHA256SUMS.txt
 [stable]: https://github.com/Startupingarage/unsub-tv-releases/releases/latest
 [sums]: https://github.com/Startupingarage/unsub-tv-releases/releases/latest/download/SHA256SUMS.txt
