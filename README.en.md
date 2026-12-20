@@ -43,9 +43,9 @@
 
 Update via **Bell → Check → Install**. [See the latest changes and downloads][release].
 
-- **Update window.** Open the bell again after installation. The background behind the text is blurred, and an outline in your theme color marks the selected action. Moving between buttons no longer plays a click in the app.
-- **Artwork.** Focus a film or video in your recommendations. Home accounts for the enlarged card and checks for a higher-resolution image.
-- **Scrolling on Ultra.** Hold an arrow on the remote to move along a row. On compatible devices, Home switches between 1296p and 1440p during pauses. Glass stays on.
+- **Learn the remote.** Open **Settings → Home screen → How to use Unsub TV**. Select one of 12 topics with the arrows and press OK. Practice 33 actions offline without changing your lists or settings.
+- **Save a movie.** In the simulated Home screen, hold OK on a cover and save it for later. Find it again in Watch later. Try voice search, rearrange apps, select an HDMI input or start a wave on the clock.
+- **Explore Home.** On supported 4K devices running Android 13 or later in **Ultra**, pause on a cover for a couple of seconds. Home switches to 3840 × 2160 and adapts resolution as you scroll. Movie poster and YouTube thumbnail quality depends on the source.
 
 <img src=".github/readme/divider.svg" width="100%" alt="">
 
