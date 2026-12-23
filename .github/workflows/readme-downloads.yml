@@ -19,8 +19,9 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
           ref: main
-      - name: Resolve release files for both languages
+      - name: Resolve TV and Windows downloads for both languages
         env:
+          PUBLISHED_TAG: ${{ (github.event.action == 'published' || github.event.action == 'prereleased' || github.event.action == 'released') && github.event.release.tag_name || '' }}
           GH_TOKEN: ${{ github.token }}
         run: python3 .github/scripts/readme_downloads.py
       - name: Commit only changed links

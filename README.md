@@ -11,7 +11,7 @@
 **Русский** · [English](README.en.md)
 
 <p align="center">
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases"><img alt="Свежая версия, включая альфа-выпуски" src="https://img.shields.io/github/v/release/Startupingarage/unsub-tv-releases?include_prereleases&sort=date&style=for-the-badge&label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&color=92baff&labelColor=131d32"></a>
+<a href="https://github.com/Startupingarage/unsub-tv-releases/releases"><img alt="Свежая версия, включая альфа-выпуски" src="https://img.shields.io/github/v/release/Startupingarage/unsub-tv-releases?include_prereleases&sort=date&filter=v*&style=for-the-badge&label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&color=92baff&labelColor=131d32"></a>
 <a href="https://github.com/Startupingarage/unsub-tv-releases/releases"><img alt="Скачивания" src="https://img.shields.io/github/downloads/Startupingarage/unsub-tv-releases/total?style=for-the-badge&label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F&color=adc8f6&labelColor=131d32"></a>
 <img alt="Android TV 8.0+" src="https://img.shields.io/badge/Android%20TV-8.0%2B-a6a8f4?style=for-the-badge&labelColor=131d32">
 <img alt="Цена: бесплатно" src="https://img.shields.io/badge/%D1%86%D0%B5%D0%BD%D0%B0-0%20%E2%82%BD%20%D0%BD%D0%B0%D0%B2%D1%81%D0%B5%D0%B3%D0%B4%D0%B0-a2ceff?style=for-the-badge&labelColor=131d32">
@@ -21,11 +21,11 @@
 
 <p align="center">
 <a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.5.2/UnsubTV-Companion-0.2.95.apk"><img alt="Скачать для телефона Android" src=".github/readme/btn-android-ru.svg" height="56"></a>&nbsp;
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.5.2/UnsubTV-Setup-1.1.97.zip"><img alt="Скачать для ПК с Windows" src=".github/readme/btn-windows-ru.svg" height="56"></a>&nbsp;
+<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/setup-v1.1.98/UnsubTV-Setup-1.1.98.exe"><img alt="Скачать для ПК с Windows" src=".github/readme/btn-windows-ru.svg" height="56"></a>&nbsp;
 <a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.5.2/UnsubTV-3.5.2-211.apk"><img alt="Скачать TV APK" src=".github/readme/btn-tv-ru.svg" height="56"></a>
 </p>
 
-<sub><a href="https://github.com/Startupingarage/unsub-tv-releases/releases/tag/v3.5.2"><b>3.5.2 · альфа</b></a> &nbsp;·&nbsp; <a href="https://github.com/Startupingarage/unsub-tv-releases/releases/latest">Стабильный выпуск</a> &nbsp;·&nbsp; <a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.5.2/SHA256SUMS.txt">SHA256SUMS</a></sub>
+<sub><a href="https://github.com/Startupingarage/unsub-tv-releases/releases/tag/v3.5.2"><b>3.5.2 · альфа</b></a> &nbsp;·&nbsp; <a href="https://github.com/Startupingarage/unsub-tv-releases/releases/latest">Стабильный выпуск</a> &nbsp;·&nbsp; <a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.5.2/SHA256SUMS.txt">SHA256SUMS</a> &nbsp;·&nbsp; <a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/setup-v1.1.98/SHA256SUMS.txt">SHA256SUMS Setup</a></sub>
 
 <br><br>
 
@@ -52,17 +52,19 @@
 ## Быстрый старт
 
 > [!IMPORTANT]
-> В **[свежем выпуске][release]** выбери один установщик под свое устройство. Для установки с телефона или ПК подключи оба устройства к одной домашней сети.
+> Для установки выбери один файл из таблицы. Ссылки учитывают альфа-версии. GitHub помечает как **Latest** [стабильный выпуск][stable], который может быть старше.
 
 ### Что скачать
+
+**[Выпуск для ТВ][release]** · [Выпуск для Windows][windows_release]
 
 | Устройство | Файл в Releases | Что это |
 | :-- | :-- | :-- |
 | 📱 **Телефон Android** | [Companion APK][android] | **Основной способ.** Ставит Unsub TV на телевизор, обновляет его и работает как пульт. |
-| 💻 **Компьютер с Windows** | [Setup ZIP][windows] | Устанавливает и обновляет приложения с ПК. |
+| 💻 **Компьютер с Windows** | [Setup EXE 1.1.98][windows] | Устанавливает и обновляет приложения на ТВ. Сам мастер обновляется из своего окна. |
 | 📺 **Сам телевизор** | [TV APK][tv] | Только Unsub TV для ручной установки или обновления (в Companion и Setup уже встроен). |
 | 🔌 **HDMI Bridge (опция)** | [Bridge APK][bridge_apk] · [Bridge EXE][bridge_exe] | Программное переключение HDMI-входов на ТВ (Android TV / YaOS) по Wi-Fi и связка с ПК для игр. |
-| 🔐 **Проверка файлов** | [SHA256SUMS.txt][checksums] | Сверь SHA-256 скачанного файла перед установкой. |
+| 🔐 **Проверка файлов** | [ТВ и телефон][checksums] · [Windows Setup][windows_checksums] | Сверь SHA-256 скачанного файла перед установкой. |
 
 > [!TIP]
 > В Companion и Setup уже есть **Unsub TV**, **Решала ТВ** и **Unsub YouTube**. Скачивать TV APK отдельно не нужно.
@@ -87,9 +89,11 @@
 <summary><b>💻 С компьютера Windows</b></summary>
 <br>
 
-1. Скачай [Setup ZIP][windows] на компьютер.
-2. Распакуй архив **полностью** и открой распакованную папку.
-3. Запусти `UnsubTV-Setup.exe` и выбери **«Новая установка»**. Если Windows предупредит о неизвестном издателе, сначала сверь контрольную сумму из `SHA256SUMS.txt`.
+1. Скачай [Unsub TV Setup][windows]. Перед запуском сверь SHA-256 файла с [контрольными суммами Setup][windows_checksums].
+2. Запусти скачанный EXE. Если выпуск доступен только в ZIP, распакуй весь архив и запусти `UnsubTV-Setup.exe` из этой папки.
+3. Для нового телевизора выбери **«Новая установка»**. Для уже настроенного — **«Обновить Unsub TV»**.
+
+**Обновление самого мастера.** Начиная с версии 1.1.98 нажми **«Проверить сейчас»** и подтверди обновление Setup, когда оно появится. Мастер сам скачает и проверит файл, затем перезапустится. Если старая версия открывает окно сохранения ZIP, один раз скачай новый [Setup][windows] по ссылке выше.
 
 </details>
 
@@ -369,7 +373,9 @@ Unsub TV распространяется по закрытой лицензии
 
 [release]: https://github.com/Startupingarage/unsub-tv-releases/releases/tag/v3.5.2
 [android]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.5.2/UnsubTV-Companion-0.2.95.apk
-[windows]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.5.2/UnsubTV-Setup-1.1.97.zip
+[windows_release]: https://github.com/Startupingarage/unsub-tv-releases/releases/tag/setup-v1.1.98
+[windows_checksums]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/setup-v1.1.98/SHA256SUMS.txt
+[windows]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/setup-v1.1.98/UnsubTV-Setup-1.1.98.exe
 [tv]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.5.2/UnsubTV-3.5.2-211.apk
 [bridge_apk]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.5.2/Unsub-TV-Bridge.apk
 [bridge_exe]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.5.2/Unsub-TV-Bridge.exe
