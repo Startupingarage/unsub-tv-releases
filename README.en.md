@@ -20,12 +20,12 @@
 <br>
 
 <p align="center">
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.5.3/UnsubTV-Companion-0.2.96.apk"><img alt="Download for Android phone" src=".github/readme/btn-android-en.svg" height="56"></a>&nbsp;
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.5.3/UnsubTV-Setup-1.1.99.zip"><img alt="Download for Windows PC" src=".github/readme/btn-windows-en.svg" height="56"></a>&nbsp;
-<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.5.3/UnsubTV-3.5.3-212.apk"><img alt="Download the TV APK" src=".github/readme/btn-tv-en.svg" height="56"></a>
+<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.5.5/UnsubTV-Companion-0.2.97.apk"><img alt="Download for Android phone" src=".github/readme/btn-android-en.svg" height="56"></a>&nbsp;
+<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.5.5/UnsubTV-Setup-1.1.100.zip"><img alt="Download for Windows PC" src=".github/readme/btn-windows-en.svg" height="56"></a>&nbsp;
+<a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.5.5/UnsubTV-3.5.5-213.apk"><img alt="Download the TV APK" src=".github/readme/btn-tv-en.svg" height="56"></a>
 </p>
 
-<sub><a href="https://github.com/Startupingarage/unsub-tv-releases/releases/tag/v3.5.3"><b>3.5.3 · alpha</b></a> &nbsp;·&nbsp; <a href="https://github.com/Startupingarage/unsub-tv-releases/releases/latest">Stable release</a> &nbsp;·&nbsp; <a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.5.3/SHA256SUMS.txt">SHA256SUMS</a> &nbsp;·&nbsp; <a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.5.3/SHA256SUMS.txt">SHA256SUMS Setup</a></sub>
+<sub><a href="https://github.com/Startupingarage/unsub-tv-releases/releases/tag/v3.5.5"><b>3.5.5 · alpha</b></a> &nbsp;·&nbsp; <a href="https://github.com/Startupingarage/unsub-tv-releases/releases/latest">Stable release</a> &nbsp;·&nbsp; <a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.5.5/SHA256SUMS.txt">SHA256SUMS</a> &nbsp;·&nbsp; <a href="https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.5.5/SHA256SUMS.txt">SHA256SUMS Setup</a></sub>
 
 <br><br>
 
@@ -61,7 +61,7 @@ Update via **Bell → Check → Install**. [See the latest changes and downloads
 | Device | File in Releases | What it is |
 | :-- | :-- | :-- |
 | 📱 **Android phone** | [Companion APK][android] | **Recommended.** Installs and updates Unsub TV over Wi-Fi ADB and acts as a remote. |
-| 💻 **Windows PC** | [Setup ZIP 1.1.99][windows] | Installs and updates TV apps. You can update Setup itself from its main window. |
+| 💻 **Windows PC** | [Setup ZIP 1.1.100][windows] | Installs and updates TV apps. You can update Setup itself from its main window. |
 | 📺 **The TV itself** | [TV APK][tv] | Just the TV app for manual installation or updates (bundled inside Companion and Setup). |
 | 🔌 **HDMI Bridge (optional)** | [Bridge APK][bridge_apk] · [Bridge EXE][bridge_exe] | Wireless HDMI input switcher for Android TV / YaOS and Windows PC gaming handoff. |
 | 🔐 **File verification** | [TV and phone][checksums] · [Windows Setup][windows_checksums] | Verify the SHA-256 of your download before installing. |
@@ -341,14 +341,14 @@ The tour features the [Interstellar poster](https://www.impawards.com/2014/inter
 <sub>Made for evenings on the couch · <a href="#readme">back to top ↑</a></sub>
 </div>
 
-[release]: https://github.com/Startupingarage/unsub-tv-releases/releases/tag/v3.5.3
-[android]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.5.3/UnsubTV-Companion-0.2.96.apk
-[windows_release]: https://github.com/Startupingarage/unsub-tv-releases/releases/tag/v3.5.3
-[windows_checksums]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.5.3/SHA256SUMS.txt
-[windows]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.5.3/UnsubTV-Setup-1.1.99.zip
-[tv]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.5.3/UnsubTV-3.5.3-212.apk
-[bridge_apk]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.5.3/Unsub-TV-Bridge.apk
-[bridge_exe]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.5.3/Unsub-TV-Bridge.exe
-[checksums]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.5.3/SHA256SUMS.txt
+[release]: https://github.com/Startupingarage/unsub-tv-releases/releases/tag/v3.5.5
+[android]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.5.5/UnsubTV-Companion-0.2.97.apk
+[windows_release]: https://github.com/Startupingarage/unsub-tv-releases/releases/tag/v3.5.5
+[windows_checksums]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.5.5/SHA256SUMS.txt
+[windows]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.5.5/UnsubTV-Setup-1.1.100.zip
+[tv]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.5.5/UnsubTV-3.5.5-213.apk
+[bridge_apk]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.5.5/Unsub-TV-Bridge.apk
+[bridge_exe]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.5.5/Unsub-TV-Bridge.exe
+[checksums]: https://github.com/Startupingarage/unsub-tv-releases/releases/download/v3.5.5/SHA256SUMS.txt
 [stable]: https://github.com/Startupingarage/unsub-tv-releases/releases/latest
 [sums]: https://github.com/Startupingarage/unsub-tv-releases/releases/latest/download/SHA256SUMS.txt
